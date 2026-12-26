@@ -1,0 +1,2357 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <title>For Vaishu — December 26 Birthday Story</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;600;700&family=Cinzel:wght@400;500;600;700&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,600&family=Great+Vibes&family=Plus+Jakarta+Sans:wght@300;400;500;600&display=swap"
+      rel="stylesheet"
+    />
+    <style>
+      :root {
+        --ink-deep: #241b35;
+        --ink-soft: #4e4063;
+        --ink-muted: #75648a;
+        --shadow-editorial: 0 24px 60px rgba(34, 22, 58, 0.14), 0 4px 16px rgba(34, 22, 58, 0.06);
+      }
+
+      *, *::before, *::after { box-sizing: border-box; }
+      html { scroll-behavior: smooth; }
+      body {
+        margin: 0;
+        min-height: 100dvh;
+        background: linear-gradient(160deg, #f9f3fa 0%, #f5eefb 45%, #fdf6f0 100%);
+        color: var(--ink-deep);
+        font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+        line-height: 1.65;
+        overflow-x: hidden;
+      }
+
+      .font-display { font-family: 'Cinzel', Georgia, serif; }
+      .font-poetic { font-family: 'Cormorant Garamond', Georgia, serif; }
+      .font-handwritten { font-family: 'Caveat', cursive; }
+      .font-script { font-family: 'Great Vibes', cursive; }
+      .hidden { display: none !important; }
+
+      /* ---------------- Full-Screen Fireworks ---------------- */
+      #fireworks-overlay {
+        position: fixed; inset: 0; z-index: 90; display: none; place-items: center;
+        background: radial-gradient(circle at 50% 45%, #1d1344 0%, #0d0824 100%);
+      }
+      #fireworks-canvas { position: absolute; inset: 0; width: 100%; height: 100%; }
+      #fireworks-banner {
+        position: relative; z-index: 2; text-align: center; pointer-events: none;
+        opacity: 0; transform: scale(0.92); transition: opacity 0.7s ease, transform 0.7s ease;
+      }
+      #fireworks-banner.show { opacity: 1; transform: scale(1); }
+
+      /* ---------------- Chapter Curtain ---------------- */
+      #chapter-curtain {
+        position: fixed; inset: 0; z-index: 85; display: none; place-items: center; padding: 1.5rem;
+        background: radial-gradient(circle at 50% 45%, #26194e 0%, #120b2c 100%);
+        color: #fffaf3; text-align: center;
+      }
+
+      /* ---------------- Strict Reference Match Lock Screen ---------------- */
+      .lock-screen-root {
+        position: relative; min-height: 100dvh; width: 100%; overflow: hidden;
+        display: flex; align-items: center; justify-content: center; padding: 1.5rem 1rem 2rem;
+        background: #130b2e; color: #fff9f2;
+      }
+      .lock-bg-photo {
+        position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover;
+        object-position: center center; z-index: 0; pointer-events: none;
+      }
+      .lock-screen-root.has-bg-photo .lock-scene-art { display: none; }
+      .lock-scene-art { position: absolute; inset: 0; z-index: 0; overflow: hidden; pointer-events: none; }
+      .lock-sky-gradient {
+        position: absolute; inset: 0;
+        background:
+          radial-gradient(circle at 26% 24%, rgba(255, 224, 186, 0.24), transparent 36%),
+          radial-gradient(circle at 82% 48%, rgba(162, 118, 224, 0.26), transparent 44%),
+          linear-gradient(180deg, #07051d 0%, #110c3a 28%, #261861 58%, #3c2274 74%, #24184f 100%);
+      }
+      .lock-cloud-bank { position: absolute; border-radius: 999px; filter: blur(22px); opacity: 0.55; }
+      .lock-cloud-bank--left { width: 48vw; height: 18vh; left: -6vw; top: 28vh; background: radial-gradient(ellipse at center, rgba(138, 108, 206, 0.45), transparent 70%); }
+      .lock-cloud-bank--right { width: 44vw; height: 20vh; right: -6vw; top: 32vh; background: radial-gradient(ellipse at center, rgba(146, 112, 214, 0.48), transparent 70%); }
+      .lock-moon-orb {
+        position: absolute; top: clamp(4.5%, 8vh, 11%); left: clamp(16%, 22vw, 25%); width: clamp(110px, 14vw, 186px); aspect-ratio: 1; border-radius: 50%;
+        background: radial-gradient(circle at 38% 36%, #fffdf6 0%, #fff0d0 48%, #f2cf9e 82%, #dfa97a 100%);
+        box-shadow: 0 0 42px rgba(255, 228, 178, 0.78), 0 0 96px rgba(246, 188, 152, 0.42), 0 0 150px rgba(192, 138, 232, 0.28);
+      }
+      .lock-moon-craters {
+        position: absolute; inset: 0; border-radius: 50%; opacity: 0.22;
+        background: radial-gradient(circle at 62% 32%, #b98b68 0%, transparent 18%), radial-gradient(circle at 32% 60%, #b98b68 0%, transparent 22%), radial-gradient(circle at 56% 70%, #b98b68 0%, transparent 14%);
+      }
+      .lock-sky-lantern {
+        position: absolute; width: clamp(20px, 2.2vw, 30px); height: clamp(26px, 2.8vw, 38px); border-radius: 6px 6px 10px 10px;
+        background: radial-gradient(circle at 50% 62%, #fff8d4 0%, #ffc468 55%, #de6c34 100%);
+        box-shadow: 0 0 20px rgba(255, 182, 92, 0.78); animation: lanternFloat 6.5s ease-in-out infinite alternate;
+      }
+      .lock-sky-lantern--1 { top: 6%; right: 17%; }
+      .lock-sky-lantern--2 { top: 28%; right: 20%; width: clamp(18px, 2vw, 26px); height: clamp(24px, 2.5vw, 34px); animation-delay: 1.4s; }
+      .lock-sky-lantern--3 { top: 38%; right: 7%; width: clamp(12px, 1.4vw, 18px); height: clamp(16px, 1.8vw, 24px); opacity: 0.85; animation-delay: 2.3s; }
+      .lock-pagoda-svg { position: absolute; right: 0; bottom: 29%; width: clamp(210px, 30vw, 410px); height: auto; filter: drop-shadow(0 0 22px rgba(255, 198, 118, 0.25)); }
+      .lock-lake-water {
+        position: absolute; left: 0; right: 0; bottom: 16%; height: 22%;
+        background: linear-gradient(180deg, rgba(64, 42, 118, 0.82) 0%, rgba(44, 30, 88, 0.94) 55%, rgba(28, 20, 62, 0.98) 100%);
+        border-top: 1px solid rgba(255, 224, 196, 0.22);
+      }
+      .lock-water-shimmer { position: absolute; top: 6%; height: 82%; filter: blur(5px); }
+      .lock-water-shimmer--moon {
+        left: 22%; width: clamp(64px, 9vw, 128px);
+        background: repeating-linear-gradient(180deg, rgba(255, 224, 178, 0.36) 0px, rgba(255, 224, 178, 0.36) 5px, transparent 5px, transparent 13px);
+      }
+      .lock-water-shimmer--palace {
+        right: 12%; width: clamp(80px, 11vw, 150px);
+        background: repeating-linear-gradient(180deg, rgba(255, 196, 122, 0.32) 0px, rgba(255, 196, 122, 0.32) 4px, transparent 4px, transparent 12px);
+      }
+      .lock-wooden-railing {
+        position: absolute; left: 24%; right: 8%; bottom: 15%; height: clamp(32px, 5vh, 48px);
+        border-top: 5px solid #352548; border-bottom: 4px solid #2b1e3c;
+        background: repeating-linear-gradient(90deg, transparent 0px, transparent 42px, rgba(53, 37, 72, 0.92) 42px, rgba(53, 37, 72, 0.92) 49px);
+        box-shadow: 0 6px 18px rgba(10, 6, 24, 0.55);
+      }
+      .lock-stone-deck {
+        position: absolute; left: 0; right: 0; bottom: 0; height: 16%;
+        background: radial-gradient(circle at 22% 35%, rgba(255, 218, 158, 0.24), transparent 36%), radial-gradient(circle at 86% 45%, rgba(255, 216, 156, 0.26), transparent 28%), linear-gradient(180deg, #32244c 0%, #24193a 55%, #19112b 100%);
+        border-top: 2px solid rgba(196, 166, 214, 0.24);
+      }
+      .lock-tree-svg { position: absolute; top: 0; left: 0; width: clamp(220px, 28vw, 410px); height: 92%; object-fit: contain; }
+      .lock-lantern-sway { transform-box: fill-box; transform-origin: top center; animation: lanternSway 4.8s ease-in-out infinite alternate; }
+      .lock-tulips-left { position: absolute; left: 0; bottom: 0; width: clamp(145px, 19vw, 240px); height: auto; }
+      .lock-puppy-svg { position: absolute; left: clamp(4%, 8.5vw, 13%); bottom: clamp(1%, 2vh, 3.5%); width: clamp(160px, 20vw, 265px); height: auto; filter: drop-shadow(0 12px 24px rgba(10, 6, 28, 0.65)); }
+      .lock-tulips-right { position: absolute; right: 0; bottom: 0; width: clamp(175px, 23vw, 290px); height: auto; }
+      @keyframes lanternFloat { from { transform: translateY(0px) rotate(-2deg); } to { transform: translateY(-9px) rotate(2deg); } }
+      @keyframes lanternSway { from { transform: translate(86px, 128px) rotate(-3deg); } to { transform: translate(86px, 128px) rotate(3deg); } }
+      @media (max-width: 760px) {
+        .lock-pagoda-svg { width: 175px; bottom: 31%; opacity: 0.72; }
+        .lock-tree-svg { width: 175px; opacity: 0.85; }
+        .lock-puppy-svg { width: 132px; left: 2%; bottom: 1%; }
+        .lock-tulips-left { width: 110px; }
+        .lock-tulips-right { width: 145px; }
+      }
+      .lock-scenery-vignette {
+        position: absolute; inset: 0; z-index: 1; pointer-events: none;
+        background: radial-gradient(circle at 50% 48%, rgba(20, 12, 48, 0.44) 0%, rgba(16, 10, 40, 0.16) 55%, rgba(12, 8, 32, 0.45) 100%);
+      }
+      .lock-center-scrim {
+        position: absolute; left: 50%; top: 15%; bottom: 6%; width: min(500px, 90vw);
+        transform: translateX(-50%); z-index: 1; pointer-events: none;
+        backdrop-filter: blur(6px);
+        -webkit-backdrop-filter: blur(6px);
+        background: radial-gradient(ellipse 68% 60% at 50% 50%, rgba(15, 10, 44, 0.42) 0%, rgba(16, 10, 44, 0.16) 65%, transparent 100%);
+        -webkit-mask-image: radial-gradient(ellipse 68% 60% at 50% 50%, #000 40%, transparent 100%);
+        mask-image: radial-gradient(ellipse 68% 60% at 50% 50%, #000 40%, transparent 100%);
+      }
+      .lock-screen-root.has-baked-bg .lock-center-scrim {
+        top: 11%; bottom: 4%; width: min(720px, 96vw);
+        backdrop-filter: blur(40px) brightness(0.58);
+        -webkit-backdrop-filter: blur(40px) brightness(0.58);
+        background: linear-gradient(180deg, rgba(13, 8, 38, 0.88) 0%, rgba(12, 8, 36, 0.95) 52%, rgba(13, 8, 38, 0.90) 100%);
+        -webkit-mask-image:
+          linear-gradient(90deg, transparent 0%, rgba(0,0,0,0.92) 10%, #000 18%, #000 82%, rgba(0,0,0,0.92) 90%, transparent 100%),
+          linear-gradient(180deg, transparent 0%, #000 10%, #000 90%, transparent 100%);
+        -webkit-mask-composite: source-in;
+        mask-image:
+          linear-gradient(90deg, transparent 0%, rgba(0,0,0,0.92) 10%, #000 18%, #000 82%, rgba(0,0,0,0.92) 90%, transparent 100%),
+          linear-gradient(180deg, transparent 0%, #000 10%, #000 90%, transparent 100%);
+        mask-composite: intersect;
+      }
+      .lock-screen-root.has-baked-bg .lock-hanging-tag {
+        min-width: 196px; padding: 1.05rem 1.6rem;
+        top: clamp(0.75rem, 3vh, 2rem); right: clamp(0.45rem, 2.2vw, 1.8rem);
+      }
+      .lock-sky-canvas { position: absolute; inset: 0; width: 100%; height: 100%; z-index: 2; pointer-events: none; }
+      .lock-hanging-tag {
+        position: absolute; top: clamp(1rem, 3.2vh, 2.1rem); right: clamp(0.85rem, 3.6vw, 2.8rem); z-index: 6;
+        padding: 0.72rem 1.2rem; max-width: 148px; text-align: center;
+        background: linear-gradient(155deg, #fff6ec, #f2d9e8); color: #311d45;
+        border-radius: 5px 11px 6px 8px; font-family: 'Caveat', cursive; font-size: 1.15rem; line-height: 1.15;
+        box-shadow: 0 14px 28px rgba(8, 4, 24, 0.52); transform: rotate(-6deg);
+        animation: tagSway 5s ease-in-out infinite; pointer-events: none;
+      }
+      .lock-tag-peg {
+        position: absolute; top: -11px; left: 50%; width: 10px; height: 16px; transform: translateX(-50%);
+        border-radius: 3px; background: linear-gradient(180deg, #b88b63, #875e3c); box-shadow: 0 2px 5px rgba(0,0,0,0.45);
+      }
+      .lock-hanging-tag::before {
+        content: ''; position: absolute; top: -2.4rem; left: 50%; width: 1.5px; height: 2.2rem;
+        background: rgba(255, 232, 200, 0.72);
+      }
+      .lock-ref-overlay {
+        position: relative; z-index: 6; width: min(560px, 94vw); padding: 1rem 0.75rem;
+        text-align: center; display: flex; flex-direction: column; align-items: center;
+      }
+      .lock-orbital-title { position: relative; display: inline-flex; align-items: center; justify-content: center; padding: 0.4rem 2.8rem; }
+      .lock-orbit-ring { position: absolute; inset: -12px -24px; width: calc(100% + 48px); height: calc(100% + 24px); pointer-events: none; }
+      .lock-passkey-heading {
+        position: relative; margin: 0; font-size: clamp(3rem, 7vw, 4.4rem); font-weight: 400; line-height: 1.05;
+        color: #fffaf0; text-shadow: 0 2px 26px rgba(255, 214, 170, 0.68), 0 0 42px rgba(210, 152, 245, 0.45);
+      }
+      .lock-headline { margin: 0.55rem 0 0.2rem; font-size: clamp(1.18rem, 2.7vw, 1.52rem); font-style: italic; color: #fff8ff; text-shadow: 0 2px 16px rgba(8, 4, 24, 0.96); }
+      .lock-subheadline { margin: 0 0 1.35rem; font-size: clamp(0.98rem, 2vw, 1.14rem); font-style: italic; color: #faecff; text-shadow: 0 2px 14px rgba(8, 4, 24, 0.96); }
+      .lock-pill-row { position: relative; display: flex; align-items: center; justify-content: center; width: min(440px, 92vw); }
+      .lock-heart-arrow { position: absolute; left: -62px; top: -10px; width: 62px; height: 44px; pointer-events: none; }
+      .lock-ref-pill {
+        position: relative; width: 100%; display: flex; align-items: center; border-radius: 999px;
+        background: rgba(58, 42, 108, 0.48); border: 1.5px solid rgba(242, 220, 255, 0.72);
+        backdrop-filter: blur(14px); box-shadow: 0 0 28px rgba(212, 172, 255, 0.34);
+      }
+      .lock-star-icon { position: absolute; left: 1.15rem; color: #ffe39a; font-size: 1.1rem; }
+      .lock-input {
+        width: 100%; padding: 0.95rem 3.3rem 0.95rem 2.95rem; border: none; background: transparent;
+        color: #fffaf5; font-family: 'Cormorant Garamond', Georgia, serif; font-size: 1.14rem; font-style: italic; outline: none;
+      }
+      .lock-input::placeholder { color: rgba(246, 232, 255, 0.8); }
+      .lock-eye-btn {
+        position: absolute; right: 1.05rem; background: transparent; border: none; color: rgba(248, 236, 255, 0.88);
+        cursor: pointer; font-size: 1rem;
+      }
+      .lock-subtle-submit {
+        margin-top: 0.45rem; padding: 0.46rem 1.3rem; border-radius: 999px;
+        border: 1px solid rgba(255, 224, 184, 0.55); background: rgba(58, 42, 108, 0.58);
+        color: #fffaf2; font-family: 'Cormorant Garamond', Georgia, serif; font-size: 1rem; font-style: italic; cursor: pointer;
+      }
+      .lock-submit-pill-btn {
+        position: absolute; right: 0.45rem; width: 34px; height: 34px; border-radius: 50%;
+        border: 1px solid rgba(255, 228, 184, 0.65);
+        background: linear-gradient(135deg, rgba(249, 212, 160, 0.38), rgba(226, 154, 212, 0.44));
+        color: #fffaf5; cursor: pointer; display: grid; place-items: center; font-weight: 600;
+      }
+      .lock-hint-line {
+        margin-top: 1rem; background: transparent; border: none; color: #ffeba8; font-weight: 600;
+        font-family: 'Cormorant Garamond', Georgia, serif; font-size: 1.08rem; font-style: italic; cursor: pointer;
+        text-shadow: 0 2px 14px rgba(8, 4, 24, 0.98), 0 0 16px rgba(255, 224, 150, 0.36);
+      }
+      .lock-hint-extra { margin: 0.35rem 0 0; font-size: 0.85rem; color: #ffe39c; text-shadow: 0 2px 10px rgba(8, 4, 24, 0.95); }
+      .lock-error { margin: 0.65rem 0 0; font-size: 0.88rem; color: #ffd0de; }
+      .lock-footer-bow { margin-top: 1.15rem; display: flex; align-items: center; justify-content: center; gap: 0.65rem; width: min(280px, 72vw); }
+      .lock-bow-line { flex: 1; height: 1px; background: linear-gradient(90deg, transparent, rgba(255, 224, 236, 0.72), transparent); }
+      .lock-birthday-footer { margin: 0.35rem 0 0; font-size: clamp(1.38rem, 3vw, 1.72rem); font-style: italic; color: #fffaf2; text-shadow: 0 2px 18px rgba(8, 4, 24, 0.98), 0 0 24px rgba(255, 224, 184, 0.42); }
+
+      /* ---------------- Story & Chapters ---------------- */
+      #story-root { position: relative; min-height: 100dvh; }
+      #ambient-petals-canvas { position: fixed; inset: 0; width: 100%; height: 100%; z-index: 1; pointer-events: none; }
+      .unified-backdrop { position: fixed; inset: 0; z-index: 0; background: url('./public/images/campus-backdrop.jpg') center/cover no-repeat; opacity: 0.25; pointer-events: none; }
+      .unified-backdrop-veil {
+        position: fixed; inset: 0; z-index: 0; pointer-events: none;
+        background: radial-gradient(circle at 18% 15%, rgba(235, 222, 252, 0.78), transparent 52%),
+          radial-gradient(circle at 82% 24%, rgba(252, 225, 236, 0.72), transparent 48%),
+          linear-gradient(180deg, rgba(253, 249, 244, 0.78) 0%, rgba(246, 240, 252, 0.86) 100%);
+      }
+      .story-chapter { position: relative; z-index: 2; padding: clamp(3.5rem, 7vw, 5.8rem) clamp(1rem, 4vw, 2.5rem); }
+      .section-intro-banner { max-width: 780px; margin: 0 auto 2.5rem; text-align: center; }
+      .section-tag {
+        display: inline-flex; align-items: center; gap: 0.4rem; padding: 0.36rem 0.95rem; border-radius: 999px;
+        font-size: 0.74rem; font-weight: 600; letter-spacing: 0.14em; text-transform: uppercase;
+        color: #6b4c8c; background: rgba(255, 255, 255, 0.86); border: 1px solid rgba(154, 122, 206, 0.28); margin-bottom: 0.9rem;
+      }
+      .cinema-heading { margin: 0 0 0.6rem; font-family: 'Cinzel', Georgia, serif; font-size: clamp(1.75rem, 4vw, 2.7rem); color: var(--ink-deep); }
+      .cinema-subline { margin: 0 auto; max-width: 600px; font-family: 'Cormorant Garamond', Georgia, serif; font-size: 1.24rem; font-style: italic; color: var(--ink-soft); }
+
+      /* Chapter End Continue Gate */
+      .chapter-end-gate { max-width: 680px; margin: 3rem auto 0; padding-top: 2rem; text-align: center; }
+      .chapter-end-divider { display: flex; align-items: center; justify-content: center; gap: 0.85rem; color: #b4789c; margin-bottom: 1rem; }
+      .chapter-end-divider span { width: 80px; height: 1px; background: linear-gradient(90deg, transparent, rgba(164, 118, 178, 0.55), transparent); }
+      .btn-chapter-continue {
+        display: inline-flex; align-items: center; gap: 0.55rem; padding: 0.92rem 2rem; border-radius: 999px;
+        border: 1px solid rgba(194, 140, 82, 0.52); background: linear-gradient(135deg, #5e4185 0%, #8f5484 55%, #bb7d68 100%);
+        color: #fffaf5; font-family: inherit; font-size: 0.94rem; font-weight: 500; cursor: pointer;
+        box-shadow: 0 14px 34px rgba(84, 54, 118, 0.28);
+      }
+
+      /* Chapter 1: Vaishu Season 18 Unified Continuous Letter */
+      .wish-unified-letter-card {
+        max-width: 920px; margin: 0 auto; border-radius: 32px;
+        padding: clamp(2rem, 4.8vw, 3.6rem) clamp(1.4rem, 4.5vw, 3.4rem);
+        background: linear-gradient(165deg, rgba(255,252,248,0.95), rgba(247,239,254,0.93) 55%, rgba(255,244,249,0.93));
+        border: 1px solid rgba(208, 178, 224, 0.52); box-shadow: var(--shadow-editorial);
+      }
+      .wish-episode-title {
+        margin: 0; font-size: clamp(1.45rem, 3.6vw, 2.3rem); font-weight: 600; line-height: 1.28;
+        background: linear-gradient(125deg, #4b3169 0%, #9b4f78 52%, #b97d4b 100%);
+        -webkit-background-clip: text; background-clip: text; color: transparent;
+      }
+      .wish-visual-duo { display: grid; grid-template-columns: minmax(0, 1.35fr) minmax(0, 0.78fr); gap: clamp(1.2rem, 3vw, 2rem); align-items: center; justify-items: center; max-width: 720px; margin: 0 auto 1.8rem; }
+      .vaishu-original-frame {
+        width: 100%; max-width: 390px; padding: 0.8rem 0.8rem 0.95rem; border-radius: 26px; margin: 0 auto;
+        background: linear-gradient(155deg, #fffaf2, #f5e7f7); border: 1.5px solid rgba(212,168,118,0.54);
+        box-shadow: 0 22px 48px rgba(46,26,72,0.2); text-align: center;
+      }
+      .vaishu-photo-matte { width: 100%; border-radius: 18px; overflow: hidden; background: #17121f; }
+      .vaishu-unaltered-img { width: 100%; max-height: 410px; height: auto; object-fit: contain; display: block; }
+      .rk-arch-frame { width: 100%; max-width: 220px; margin: 0 auto; padding: 0.42rem; border-radius: 20px; background: linear-gradient(145deg, #fff6e4, #f7e4ee); border: 1.5px solid rgba(216,166,92,0.62); box-shadow: 0 16px 34px rgba(82,54,34,0.16); }
+      .rk-sanctuary-img { width: 100%; max-height: 220px; height: auto; object-fit: contain; border-radius: 16px; display: block; margin: 0 auto; }
+      .wish-continuous-letter { max-width: 720px; margin: 0 auto; text-align: left; display: flex; flex-direction: column; gap: 1.35rem; }
+      .wish-letter-p { margin: 0; font-size: clamp(1.24rem, 2.3vw, 1.48rem); line-height: 1.78; color: #2f2344; }
+      @media (max-width: 820px) { .wish-visual-duo { grid-template-columns: 1fr; } }
+
+      /* Chapter 2 Photographic Story — C-Drama Sunlit Arch Stage + memory1.jpeg + Verbatim Message */
+      .page2-photo-story-section {
+        position: relative; overflow: hidden; border-radius: 32px; max-width: 1180px; margin: 0 auto;
+        padding: clamp(2.2rem, 5vw, 3.8rem) clamp(1.2rem, 4vw, 3rem);
+        background:
+          radial-gradient(circle at 18% 16%, rgba(255, 224, 184, 0.42), transparent 46%),
+          radial-gradient(circle at 82% 24%, rgba(235, 198, 245, 0.44), transparent 48%),
+          radial-gradient(circle at 50% 90%, rgba(212, 222, 255, 0.4), transparent 52%),
+          linear-gradient(155deg, rgba(252, 244, 249, 0.94) 0%, rgba(244, 234, 252, 0.92) 52%, rgba(255, 244, 238, 0.94) 100%);
+        border: 1px solid rgba(216, 186, 226, 0.5); box-shadow: 0 28px 72px rgba(42, 26, 72, 0.14);
+      }
+      .page2-cdrama-backdrop { position: absolute; inset: 0; pointer-events: none; overflow: hidden; z-index: 0; }
+      .page2-sunbeam {
+        position: absolute; top: -18%; left: -8%; width: 68%; height: 130%;
+        background: linear-gradient(135deg, rgba(255, 240, 210, 0.42) 0%, rgba(255, 218, 226, 0.16) 45%, transparent 72%);
+        transform: rotate(-8deg);
+      }
+      .page2-dusk-orb { position: absolute; border-radius: 50%; filter: blur(28px); }
+      .page2-dusk-orb--one { width: 300px; height: 300px; top: 8%; left: 6%; background: radial-gradient(circle, rgba(249, 216, 174, 0.46), transparent 68%); }
+      .page2-dusk-orb--two { width: 340px; height: 340px; bottom: 6%; right: 8%; background: radial-gradient(circle, rgba(214, 186, 246, 0.44), transparent 70%); }
+      .page2-petal-mote {
+        position: absolute; color: rgba(196, 146, 186, 0.72);
+        text-shadow: 0 0 12px rgba(255, 236, 210, 0.85); animation: page2FloatMote 6.2s ease-in-out infinite alternate;
+      }
+      .page2-petal-mote--1 { top: 14%; left: 46%; font-size: 0.95rem; }
+      .page2-petal-mote--2 { top: 38%; right: 6%; font-size: 1.05rem; animation-delay: 1.4s; }
+      .page2-petal-mote--3 { bottom: 18%; left: 42%; font-size: 0.88rem; animation-delay: 2.3s; }
+      @keyframes page2FloatMote { from { transform: translateY(0px) scale(0.92); opacity: 0.45; } to { transform: translateY(-12px) scale(1.18); opacity: 0.9; } }
+      .page2-story-layout {
+        position: relative; z-index: 2; max-width: 1060px; margin: 0 auto;
+        display: grid; grid-template-columns: minmax(0, 0.95fr) minmax(0, 1.05fr);
+        gap: clamp(2rem, 4.2vw, 3.4rem); align-items: center;
+      }
+      .page2-hero-photo-col { position: relative; margin: 0; padding: 1.1rem; display: flex; justify-content: center; }
+      .page2-cdrama-arch-bg {
+        position: absolute; inset: 0.15rem 0.6rem; border-radius: 220px 220px 32px 32px;
+        background: radial-gradient(circle at 50% 24%, rgba(255, 240, 208, 0.68), rgba(247, 218, 236, 0.42) 55%, rgba(224, 210, 248, 0.34) 100%);
+        border: 1.5px solid rgba(226, 186, 146, 0.56);
+        box-shadow: 0 24px 60px rgba(88, 54, 118, 0.16), inset 0 0 42px rgba(255, 250, 244, 0.72);
+        pointer-events: none;
+      }
+      .page2-photo-canvas {
+        position: relative; z-index: 1; width: 100%; padding: 0.7rem; border-radius: 24px;
+        background: rgba(255, 253, 250, 0.94); border: 1.5px solid rgba(218, 180, 152, 0.58);
+        box-shadow: 0 22px 54px rgba(42, 24, 72, 0.2);
+      }
+      .page2-photo-canvas img {
+        width: 100%; max-height: 70dvh; height: auto; object-fit: contain;
+        display: block; margin: 0 auto; border-radius: 16px; background: #faf4fc;
+      }
+      .page2-scrolling-prose-col {
+        display: flex; flex-direction: column; gap: 1.45rem;
+        padding: clamp(1.5rem, 3.2vw, 2.4rem); border-radius: 26px;
+        background: rgba(255, 251, 247, 0.84); border: 1px solid rgba(212, 182, 224, 0.46);
+        backdrop-filter: blur(14px); box-shadow: 0 20px 50px rgba(42, 24, 72, 0.1);
+      }
+      .page2-prose-p { margin: 0; font-size: clamp(1.2rem, 2vw, 1.38rem); line-height: 1.82; color: #322346; }
+      .page2-prose-p--closing {
+        margin-top: 0.35rem; padding-top: 0.95rem; border-top: 1px solid rgba(196, 154, 198, 0.34);
+        font-size: clamp(1.32rem, 2.2vw, 1.52rem); font-weight: 600; color: #6b3564;
+      }
+      @media (max-width: 860px) {
+        .page2-story-layout { grid-template-columns: 1fr; align-items: start; }
+        .page2-cdrama-arch-bg { inset: 0.15rem 0.25rem; }
+      }
+
+            /* Chapter 3 Written Story — Fold-Out Starry Scrapbook Scroll (Reference Style) */
+      .scrapbook-scroll-ribbon {
+        position: relative; max-width: 820px; margin: 0 auto;
+        padding: clamp(2rem, 5vw, 3.4rem) clamp(1rem, 4vw, 2.8rem) clamp(2.4rem, 5vw, 3.6rem);
+        border-radius: 26px; background-color: #191524;
+        background-image:
+          radial-gradient(rgba(255, 248, 235, 0.48) 1px, transparent 1.5px),
+          radial-gradient(rgba(248, 198, 224, 0.36) 1.2px, transparent 1.8px),
+          radial-gradient(rgba(249, 216, 167, 0.4) 1px, transparent 1.5px);
+        background-size: 38px 38px, 56px 56px, 72px 72px;
+        background-position: 0 0, 14px 20px, 28px 10px;
+        border: 2px solid rgba(255, 236, 246, 0.24);
+        box-shadow: 0 32px 78px rgba(18, 12, 34, 0.36), inset 0 0 0 8px rgba(255, 255, 255, 0.03);
+        display: flex; flex-direction: column; align-items: center;
+      }
+      .scrapbook-doodle { position: absolute; font-size: 1.45rem; filter: drop-shadow(0 4px 10px rgba(0, 0, 0, 0.45)); pointer-events: none; }
+      .scrapbook-doodle--tl { top: 1rem; left: 1.15rem; transform: rotate(-10deg); }
+      .scrapbook-doodle--tr { top: 1rem; right: 1.15rem; transform: rotate(12deg); }
+      .scrapbook-paper-scroll {
+        position: relative; width: 100%;
+        padding: clamp(2rem, 5vw, 3.2rem) clamp(1.3rem, 4.5vw, 3rem); border-radius: 18px;
+        background: repeating-linear-gradient(180deg, rgba(255, 252, 247, 0.98) 0px, rgba(255, 252, 247, 0.98) 35px, rgba(182, 164, 206, 0.2) 36px), #fffdf8;
+        border: 2px dashed rgba(226, 204, 234, 0.78); box-shadow: 0 20px 50px rgba(6, 4, 18, 0.46);
+      }
+      .scrapbook-sticker { position: absolute; font-size: 1.5rem; pointer-events: none; filter: drop-shadow(0 4px 8px rgba(32, 18, 56, 0.2)); }
+      .scrapbook-sticker--bandaid { top: 16%; right: -0.55rem; transform: rotate(22deg); }
+      .scrapbook-sticker--mail { top: 42%; left: -0.6rem; transform: rotate(-12deg); }
+      .scrapbook-sticker--tulips { top: 70%; right: -0.55rem; transform: rotate(10deg); }
+      .scrapbook-sticker--teddy { bottom: 1rem; right: 1.2rem; transform: rotate(-6deg); }
+      .letter-photo-stage { width: min(460px, 100%); margin: 0 auto 2.2rem; text-align: center; }
+      .letter-photo-frame {
+        position: relative; padding: 0.75rem 0.75rem 1.3rem; border-radius: 16px;
+        background: linear-gradient(155deg, #fffdf9, #f7eefb); border: 1px solid rgba(226, 202, 236, 0.7);
+        box-shadow: 0 22px 48px rgba(6, 4, 18, 0.48); transform: rotate(-1.4deg);
+      }
+      .letter-photo-frame img {
+        width: 100%; max-height: 440px; height: auto; object-fit: contain;
+        border-radius: 10px; display: block; margin: 0 auto; background: #faf4fc;
+      }
+      .letter-inline-photo { margin: 2rem auto; text-align: center; }
+      .letter-inline-photo-inner {
+        position: relative; width: min(420px, 100%); margin: 0 auto; padding: 0.7rem 0.7rem 1.2rem; border-radius: 16px;
+        background: linear-gradient(155deg, #fffdf9, #f7eefb); border: 1px solid rgba(204, 174, 218, 0.56);
+        box-shadow: 0 18px 40px rgba(42, 26, 72, 0.18); transform: rotate(1.1deg);
+      }
+      .letter-inline-photo-inner img {
+        width: 100%; max-height: 400px; height: auto; object-fit: contain;
+        border-radius: 10px; display: block; margin: 0 auto; background: #faf4fc;
+      }
+      .letter-ending-constellation {
+        position: relative; width: min(640px, 100%); margin: 2.6rem auto 0; padding: 2.2rem 1rem 1.4rem;
+        display: flex; align-items: center; justify-content: center; flex-wrap: wrap; gap: clamp(1.5rem, 5vw, 3.2rem);
+      }
+      .letter-mini-polaroid {
+        position: relative; margin: 0; width: clamp(162px, 24vw, 212px); padding: 0.65rem 0.65rem 1.55rem;
+        border-radius: 10px; background: linear-gradient(165deg, #fffefb, #f8effb);
+        border: 1px solid rgba(204, 176, 224, 0.55);
+        box-shadow: 0 20px 44px rgba(8, 4, 20, 0.52), 0 0 28px rgba(244, 198, 226, 0.28);
+      }
+      .letter-mini-polaroid--left { animation: scrapFloatA 5.8s ease-in-out infinite; }
+      .letter-mini-polaroid--right { animation: scrapFloatB 6.4s ease-in-out infinite; }
+      .letter-polaroid-tape {
+        position: absolute; top: -10px; left: 50%; width: 54px; height: 18px;
+        transform: translateX(-50%) rotate(-2deg); border-radius: 3px; z-index: 2;
+        background: rgba(244, 214, 184, 0.8); border: 1px solid rgba(208, 174, 134, 0.45);
+      }
+      .letter-mini-polaroid-img { width: 100%; border-radius: 6px; overflow: hidden; background: #faf4fc; }
+      .letter-mini-polaroid-img img { width: 100%; max-height: 220px; height: auto; object-fit: contain; display: block; margin: 0 auto; }
+      .letter-mini-polaroid-star { position: absolute; bottom: 0.38rem; right: 0.65rem; font-size: 0.92rem; color: #b777a4; }
+      .letter-glow-particle {
+        position: absolute; pointer-events: none; color: #e6b87a;
+        text-shadow: 0 0 12px rgba(249, 216, 167, 0.88); animation: particleTwinkle 3.2s ease-in-out infinite alternate;
+      }
+      .letter-glow-particle--a { top: 0.4rem; left: 8%; font-size: 1.05rem; }
+      .letter-glow-particle--b { top: 1.2rem; right: 10%; font-size: 1.15rem; animation-delay: 0.8s; color: #d698cf; }
+      .letter-glow-particle--c { bottom: 0.6rem; left: 16%; font-size: 0.85rem; animation-delay: 1.5s; }
+      .letter-glow-particle--d { bottom: 0.8rem; right: 16%; font-size: 1rem; animation-delay: 2.1s; color: #c89be8; }
+      @keyframes scrapFloatA { 0%, 100% { transform: translateY(0px) rotate(-3.5deg); } 50% { transform: translateY(-10px) rotate(-1.5deg); } }
+      @keyframes scrapFloatB { 0%, 100% { transform: translateY(-4px) rotate(3.2deg); } 50% { transform: translateY(7px) rotate(1.4deg); } }
+      @keyframes particleTwinkle { 0% { opacity: 0.35; transform: scale(0.85); } 100% { opacity: 1; transform: scale(1.25); } }
+      .scroll-reveal { opacity: 0; transform: translateY(28px); transition: opacity 0.85s cubic-bezier(0.22, 1, 0.36, 1), transform 0.85s cubic-bezier(0.22, 1, 0.36, 1); }
+      .scroll-reveal.is-revealed { opacity: 1; transform: translateY(0); }
+
+      /* Songs & Apology */
+      .song-stage { position: relative; overflow: hidden; color: #fffaf5; border-radius: 28px; }
+      .song-stage--bairan {
+        background:
+          radial-gradient(circle at 22% 18%, rgba(235, 198, 255, 0.28), transparent 46%),
+          radial-gradient(circle at 82% 76%, rgba(255, 212, 168, 0.24), transparent 50%),
+          linear-gradient(155deg, #2d2154 0%, #4e377d 52%, #7c5694 100%);
+      }
+      .song-stage--maafi {
+        background:
+          radial-gradient(circle at 78% 20%, rgba(164, 210, 255, 0.22), transparent 46%),
+          radial-gradient(circle at 24% 80%, rgba(249, 216, 167, 0.22), transparent 50%),
+          linear-gradient(155deg, #1b244b 0%, #2d386e 52%, #4e457a 100%);
+      }
+      .song-stage--kabhi {
+        background:
+          radial-gradient(circle at 50% 88%, rgba(255, 166, 118, 0.34), transparent 56%),
+          radial-gradient(circle at 78% 18%, rgba(245, 206, 255, 0.2), transparent 46%),
+          linear-gradient(165deg, #1a143b 0%, #3a2359 46%, #733b5c 78%, #a65c5e 100%);
+      }
+      .song-atmos { position: absolute; inset: 0; pointer-events: none; overflow: hidden; z-index: 0; }
+      .song-stage-inner, .song-stage .chapter-end-gate { position: relative; z-index: 2; }
+      .song-stage-inner {
+        max-width: 1020px; margin: 0 auto; display: grid; grid-template-columns: minmax(0, 0.92fr) minmax(0, 1.08fr);
+        gap: 2.1rem; align-items: center;
+        padding: clamp(1.5rem, 3.8vw, 2.7rem); border-radius: 30px; background: rgba(18, 12, 38, 0.48);
+        border: 1px solid rgba(255, 232, 248, 0.22); backdrop-filter: blur(16px);
+        box-shadow: 0 28px 70px rgba(10, 6, 28, 0.42);
+      }
+      .song-disc-wrap { position: relative; width: 148px; height: 148px; margin: 0 auto 1rem; display: grid; place-items: center; }
+      .song-pulse-halo {
+        position: absolute; inset: -16px; border-radius: 50%; opacity: 0.38;
+        background: radial-gradient(circle, rgba(246, 198, 224, 0.48), transparent 68%);
+        transition: opacity 0.35s ease, transform 0.35s ease;
+      }
+      .song-stage--playing .song-pulse-halo { opacity: 0.98; animation: haloBeat 1.3s ease-in-out infinite alternate; }
+      .song-vinyl-disc {
+        position: relative; width: 128px; height: 128px; border-radius: 50%;
+        background: radial-gradient(circle, #f8d4a2 0%, #f8d4a2 16%, #24193f 18%, #150e29 68%, #34255c 100%);
+        border: 2px solid rgba(249, 216, 167, 0.52); box-shadow: 0 14px 34px rgba(8, 4, 22, 0.55);
+        display: grid; place-items: center;
+      }
+      .song-stage--playing .song-vinyl-disc { animation: spinDisc 8s linear infinite; }
+      .song-wave-bars { display: flex; align-items: flex-end; justify-content: center; gap: 5px; height: 28px; margin: 0 auto 0.9rem; }
+      .song-wave-bar { width: 4px; height: 8px; border-radius: 999px; background: linear-gradient(180deg, #f9d8a7, #f4a8c8); opacity: 0.65; }
+      .song-stage--playing .song-wave-bar { opacity: 1; animation: songEqualizer 0.72s ease-in-out infinite alternate; }
+      .song-stage--playing .song-wave-bar:nth-child(2n) { animation-duration: 0.58s; animation-delay: 0.14s; }
+      .song-stage--playing .song-wave-bar:nth-child(3n) { animation-duration: 0.92s; animation-delay: 0.28s; }
+      .song-progress-wrap { max-width: 290px; margin: 0 auto 1rem; }
+      .song-progress-track { width: 100%; height: 6px; border-radius: 999px; background: rgba(255, 255, 255, 0.18); overflow: hidden; cursor: pointer; }
+      .song-progress-fill { width: 0%; height: 100%; border-radius: inherit; background: linear-gradient(90deg, #f7d3a0, #f4a8c8); transition: width 0.18s linear; }
+      .song-time-row { display: flex; justify-content: space-between; font-size: 0.75rem; color: rgba(246, 234, 255, 0.74); margin-top: 0.35rem; }
+      .song-note-card {
+        padding: clamp(1.3rem, 3vw, 1.8rem); border-radius: 22px;
+        background: rgba(255, 250, 245, 0.08); border: 1px solid rgba(255, 232, 248, 0.18);
+      }
+      .song-msg-p { margin: 0 0 0.9rem; font-size: clamp(1.14rem, 2.1vw, 1.3rem); line-height: 1.66; color: #fff8f0; }
+
+      /* Song 1: Bairan Dreamy Clouds & Sparkles */
+      .bairan-cloud {
+        position: absolute; border-radius: 999px;
+        background: radial-gradient(ellipse at center, rgba(244, 224, 255, 0.24), rgba(226, 198, 255, 0.05) 65%, transparent);
+        filter: blur(8px); animation: cloudFloat 16s ease-in-out infinite alternate;
+      }
+      .song-stage--playing .bairan-cloud { animation-duration: 9s; }
+      .bairan-sparkle {
+        position: absolute; width: 7px; height: 7px; border-radius: 50%;
+        background: radial-gradient(circle, #fff3c8, rgba(255, 214, 242, 0.2));
+        box-shadow: 0 0 12px rgba(255, 224, 178, 0.85);
+        animation: playfulBob 4.2s ease-in-out infinite;
+      }
+      .song-stage--playing .bairan-sparkle { animation-duration: 2.1s; transform: scale(1.25); }
+
+      /* Song 2: Maafi Hopeful Orbs & Peaceful Ripples */
+      .maafi-ripple {
+        position: absolute; inset: -10px; border-radius: 50%;
+        border: 1.5px solid rgba(249, 216, 167, 0.35); opacity: 0; pointer-events: none;
+      }
+      .song-stage--playing .maafi-ripple { animation: hopeRipple 2.4s ease-out infinite; }
+      .song-stage--playing .maafi-ripple--2 { animation-delay: 1.2s; }
+      .maafi-orb {
+        position: absolute; border-radius: 50%;
+        background: radial-gradient(circle, rgba(255, 232, 190, 0.45), rgba(182, 212, 255, 0.12) 60%, transparent);
+        animation: orbRise 11s ease-in-out infinite;
+      }
+      .song-stage--playing .maafi-orb { animation-duration: 6s; }
+
+      /* Song 3: Kabhi Bhulunga Sunset, Stars & Nostalgic Photo Transitions */
+      .kabhi-star {
+        position: absolute; width: 3px; height: 3px; border-radius: 50%; background: #fff8e0;
+        box-shadow: 0 0 10px rgba(255, 236, 180, 0.9); animation: starTwinkle 3.2s ease-in-out infinite alternate;
+      }
+      .song-stage--playing .kabhi-star { animation-duration: 1.4s; }
+      .kabhi-memory-frame {
+        position: relative; width: min(290px, 100%); aspect-ratio: 4/3; margin: 1.15rem auto 0;
+        padding: 0.5rem; border-radius: 18px; background: rgba(255, 250, 244, 0.14);
+        border: 1px solid rgba(255, 224, 188, 0.38); box-shadow: 0 18px 40px rgba(14, 8, 30, 0.42);
+      }
+      .kabhi-memory-slide {
+        position: absolute; inset: 0.5rem; border-radius: 12px; overflow: hidden; opacity: 0;
+        background: rgba(18, 12, 34, 0.6); transform: scale(1.03); transition: opacity 1.4s ease, transform 4.2s ease;
+      }
+      .kabhi-memory-slide.is-active { opacity: 1; transform: scale(1); }
+      .kabhi-memory-slide img { width: 100%; height: 100%; object-fit: contain; display: block; }
+      @keyframes haloBeat { from { transform: scale(0.95); } to { transform: scale(1.12); } }
+      @keyframes songEqualizer { 0% { height: 7px; } 100% { height: 26px; } }
+      @keyframes cloudFloat { from { transform: translateX(-18px) translateY(0); } to { transform: translateX(24px) translateY(-10px); } }
+      @keyframes playfulBob { 0%, 100% { transform: translateY(0) scale(0.9); opacity: 0.45; } 50% { transform: translateY(-14px) scale(1.2); opacity: 1; } }
+      @keyframes hopeRipple { 0% { transform: scale(0.85); opacity: 0.72; } 100% { transform: scale(1.55); opacity: 0; } }
+      @keyframes orbRise { 0%, 100% { transform: translateY(12px) scale(0.92); opacity: 0.35; } 50% { transform: translateY(-18px) scale(1.1); opacity: 0.75; } }
+      @keyframes starTwinkle { from { opacity: 0.25; transform: scale(0.8); } to { opacity: 1; transform: scale(1.35); } }
+      .btn-cinema {
+        display: inline-flex; align-items: center; justify-content: center; gap: 0.45rem;
+        padding: 0.78rem 1.5rem; border-radius: 999px; border: 1px solid rgba(186, 132, 74, 0.48);
+        background: linear-gradient(135deg, #634689 0%, #8e5684 52%, #b57c6a 100%);
+        color: #fffaf5; font-family: inherit; font-size: 0.9rem; font-weight: 500; cursor: pointer; text-decoration: none;
+      }
+      .apology-scroll-parchment {
+        max-width: 780px; margin: 0 auto; padding: clamp(2rem, 5vw, 3.4rem) clamp(1.4rem, 4.5vw, 3.2rem); border-radius: 28px;
+        background: linear-gradient(170deg, rgba(255, 252, 248, 0.96), rgba(248, 242, 252, 0.94));
+        border: 1px solid rgba(186, 160, 212, 0.4); box-shadow: var(--shadow-editorial);
+      }
+
+      /* Chapter 7: HAPPY 18TH BIRTHDAY Wrapped Presents */
+      .happy-18th-crest {
+        display: inline-flex; align-items: center; justify-content: center; gap: 0.75rem;
+        margin: 0.35rem auto 1rem; padding: 0.72rem 1.85rem; border-radius: 999px;
+        background: linear-gradient(135deg, rgba(94, 65, 133, 0.94), rgba(154, 78, 128, 0.94) 55%, rgba(189, 128, 86, 0.92));
+        border: 1px solid rgba(255, 224, 178, 0.62); color: #fffaf2;
+        box-shadow: 0 14px 36px rgba(82, 46, 114, 0.24);
+      }
+      .presents-showcase-grid {
+        max-width: 1140px; margin: 0 auto; display: grid;
+        grid-template-columns: repeat(auto-fill, minmax(175px, 1fr)); gap: 2.2rem 1.8rem; padding-top: 1.5rem;
+      }
+      .present-box-btn {
+        position: relative; background: transparent; border: none; padding: 1.2rem 0.4rem 0.4rem;
+        cursor: pointer; display: flex; flex-direction: column; align-items: center; text-align: center;
+      }
+      .present-bow-sculpture { position: relative; width: 68px; height: 22px; z-index: 4; margin-bottom: -4px; transition: transform 0.35s ease; }
+      .present-bow-wing { position: absolute; top: 2px; width: 28px; height: 16px; border-radius: 50% 50% 35% 35%; border: 1.5px solid rgba(255,255,255,0.5); }
+      .present-bow-wing--l { left: 6px; transform: rotate(-16deg); }
+      .present-bow-wing--r { right: 6px; transform: rotate(16deg); }
+      .present-bow-knot { position: absolute; left: 50%; top: 7px; width: 12px; height: 12px; transform: translateX(-50%); border-radius: 50%; }
+      .present-box-lid {
+        position: relative; width: 146px; height: 28px; border-radius: 8px; z-index: 3;
+        box-shadow: 0 8px 18px rgba(42, 24, 72, 0.16); overflow: hidden; transform-origin: left bottom; transition: transform 0.4s ease;
+      }
+      .present-box-cube {
+        position: relative; width: 134px; height: 108px; border-radius: 4px 4px 12px 12px; margin-top: -2px;
+        box-shadow: 0 16px 32px rgba(42, 24, 72, 0.18); display: flex; align-items: center; justify-content: center; overflow: hidden;
+      }
+      .present-box-btn:hover { transform: translateY(-6px); transition: transform 0.25s ease; }
+      .present-box-btn.is-popping .present-box-lid { transform: translateY(-16px) rotate(-22deg); }
+
+      /* Chapter 8: Refined Pearl, Lavender & Champagne-Gold Memory Jar */
+      .jar-stage {
+        position: relative; width: 100%; max-width: 580px; margin: 0 auto; height: clamp(400px, 56vh, 510px);
+        border-radius: 34px;
+        background: radial-gradient(circle at 50% 34%, rgba(255,250,244,0.92) 0%, rgba(246,228,246,0.82) 38%, rgba(220,206,248,0.78) 72%, rgba(198,192,240,0.76) 100%);
+        border: 1.5px solid rgba(228, 196, 146, 0.58);
+        box-shadow: 0 28px 72px rgba(56, 34, 92, 0.2), inset 0 0 54px rgba(255, 248, 255, 0.78);
+        overflow: hidden; cursor: pointer;
+      }
+      #jar-canvas { width: 100%; height: 100%; display: block; cursor: pointer; }
+      .emerged-papers-stream {
+        width: 100%; max-width: 1100px; margin: 2rem auto 0; display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 2rem 1.5rem; align-items: start;
+      }
+      .emerged-star-note-unit {
+        position: relative; display: flex; flex-direction: column; align-items: center; padding-top: 1.1rem;
+        animation: gentleDownwardFloat 1.25s cubic-bezier(0.22, 1, 0.36, 1);
+      }
+      .emerged-star-crest { position: relative; z-index: 3; font-size: 2.35rem; line-height: 1; margin-bottom: -0.9rem; }
+      .emerged-coloured-paper {
+        position: relative; width: 100%; padding: 1.8rem 1.35rem 1.3rem; border-radius: 18px; border: 1.5px solid;
+        box-shadow: 0 18px 42px rgba(46, 28, 78, 0.14); text-align: center;
+        transform-origin: top center; animation: unfoldPaper 0.5s cubic-bezier(0.22, 1, 0.36, 1);
+      }
+      .emerged-downward-reveal { animation: revealDownward 1.15s 0.22s both ease-out; }
+      @keyframes gentleDownwardFloat { from { opacity: 0; transform: translateY(-42px) scale(0.88); } to { opacity: 1; transform: translateY(0) scale(1); } }
+      @keyframes unfoldPaper { from { opacity: 0; transform: scaleY(0.1); } to { opacity: 1; transform: scaleY(1); } }
+      @keyframes revealDownward { from { clip-path: inset(0 0 100% 0); } to { clip-path: inset(0 0 0% 0); } }
+
+      /* Chapter 10: Friendship Finale */
+      .friendship-finale-card {
+        max-width: 780px; margin: 0 auto; padding: clamp(2rem, 5vw, 3.5rem) clamp(1.5rem, 4.5vw, 3.2rem);
+        border-radius: 32px; background: rgba(255, 252, 248, 0.92); border: 1px solid rgba(206, 174, 232, 0.52);
+        box-shadow: var(--shadow-editorial); text-align: center;
+      }
+
+      .paper-modal-backdrop {
+        position: fixed; inset: 0; z-index: 80; display: flex; align-items: center; justify-content: center;
+        padding: 1.25rem; background: rgba(22, 14, 42, 0.68); backdrop-filter: blur(8px);
+      }
+      .paper-sheet {
+        position: relative; width: min(600px, 100%); padding: 2.2rem; border-radius: 26px;
+        background: linear-gradient(165deg, #fffdf9 0%, #fbf3ea 100%); box-shadow: 0 32px 80px rgba(15, 10, 32, 0.42); text-align: center;
+      }
+      .paper-modal-close {
+        position: absolute; top: 1rem; right: 1rem; width: 34px; height: 34px; border-radius: 50%;
+        border: 1px solid rgba(117, 100, 138, 0.25); background: #fff; cursor: pointer; font-weight: 700;
+      }
+
+      @keyframes tagSway { 0%, 100% { transform: rotate(-6deg); } 50% { transform: rotate(-4deg); } }
+      @keyframes spinDisc { from { transform: rotate(0deg); } to { transform: rotate(360deg); } }
+
+      @media (max-width: 820px) {
+        .song-stage-inner { grid-template-columns: 1fr; }
+        .lock-heart-arrow { display: none; }
+        .presents-showcase-grid { grid-template-columns: repeat(auto-fill, minmax(148px, 1fr)); gap: 1.4rem 1rem; }
+      }
+    </style>
+  </head>
+  <body>
+    <div id="fireworks-overlay" aria-hidden="true">
+      <canvas id="fireworks-canvas"></canvas>
+      <div id="fireworks-banner">
+        <p style="margin:0 0 0.3rem;font-size:0.82rem;letter-spacing:0.28em;text-transform:uppercase;color:#f8d8a8;">December 26</p>
+        <h2 class="font-script" style="margin:0;font-size:clamp(2.5rem,6vw,4.4rem);font-weight:400;color:#fff9ef;text-shadow:0 0 34px rgba(255,224,168,0.85);">Happy Birthday, Vaishu ✦</h2>
+      </div>
+    </div>
+
+    <div id="chapter-curtain">
+      <div>
+        <span id="curtain-code" style="display:inline-block;padding:0.34rem 1rem;border-radius:999px;border:1px solid rgba(248,214,166,0.4);font-size:0.78rem;letter-spacing:0.2em;text-transform:uppercase;color:#f8d8a8;margin-bottom:0.9rem;"></span>
+        <h2 id="curtain-title" class="font-display" style="margin:0 0 0.65rem;font-size:clamp(1.9rem,4.5vw,2.9rem);"></h2>
+        <p id="curtain-mood" class="font-poetic" style="margin:0;font-size:1.3rem;font-style:italic;color:rgba(240,224,255,0.85);"></p>
+      </div>
+    </div>
+
+    <!-- 1. STRICT REFERENCE LOCK SCREEN -->
+    <section id="lock-screen" class="lock-screen-root" aria-label="Birthday Surprise Entry">
+      <script>
+        window.onLockBgLoad = function (img) {
+          var p = img.parentElement;
+          if (!p) return;
+          p.classList.add('has-bg-photo');
+          var src = img.currentSrc || img.src || '';
+          if (/lock-scene\.jpg/i.test(src)) p.classList.remove('has-baked-bg');
+          else p.classList.add('has-baked-bg');
+        };
+        window.tryImgFallback = function (img) {
+          var raw = img.getAttribute('data-fallbacks');
+          if (!raw) {
+            img.style.display = 'none';
+            return;
+          }
+          var list = raw.split('|');
+          var step = Number(img.getAttribute('data-fb-step') || '0');
+          if (step < list.length) {
+            img.setAttribute('data-fb-step', String(step + 1));
+            img.src = list[step];
+          } else {
+            img.onerror = null;
+            img.style.display = 'none';
+            if (img.id === 'lock-bg-photo' && img.parentElement) {
+              img.parentElement.classList.remove('has-bg-photo');
+            }
+          }
+        };
+      </script>
+      <img
+        id="lock-bg-photo"
+        class="lock-bg-photo"
+        src="./public/images/lock-scene.jpg"
+        data-fallbacks="./public/images/lock.JPEG|./public/images/lock.jpeg"
+        onload="onLockBgLoad(this)"
+        onerror="tryImgFallback(this)"
+        alt=""
+        aria-hidden="true"
+      />
+      <div class="lock-scene-art" aria-hidden="true">
+          <div class="lock-sky-gradient"></div>
+          <div class="lock-cloud-bank lock-cloud-bank--left"></div>
+          <div class="lock-cloud-bank lock-cloud-bank--right"></div>
+          <div class="lock-moon-orb">
+            <div class="lock-moon-craters"></div>
+          </div>
+          <span class="lock-sky-lantern lock-sky-lantern--1"></span>
+          <span class="lock-sky-lantern lock-sky-lantern--2"></span>
+          <span class="lock-sky-lantern lock-sky-lantern--3"></span>
+          <svg class="lock-pagoda-svg" viewBox="0 0 360 220" fill="none">
+            <path d="M20 220 C85 160, 145 145, 220 150 C275 154, 325 130, 360 112 L360 220 Z" fill="#17113b" opacity="0.92" />
+            <g transform="translate(175, 42)">
+              <path d="M46 0 L50 10 L42 10 Z" fill="#ffd99a" />
+              <path d="M18 22 Q46 8 74 22 Q58 26 46 25 Q34 26 18 22 Z" fill="#23184a" stroke="#f7be88" stroke-width="1" />
+              <rect x="29" y="25" width="34" height="16" fill="#2a1c54" />
+              <rect x="35" y="28" width="6" height="9" rx="1" fill="#ffc978" />
+              <rect x="45" y="28" width="6" height="9" rx="1" fill="#ffd894" />
+              <rect x="54" y="28" width="5" height="9" rx="1" fill="#ffc978" />
+              <path d="M8 45 Q46 29 84 45 Q64 50 46 49 Q28 50 8 45 Z" fill="#201544" stroke="#f5b47c" stroke-width="1" />
+              <rect x="22" y="48" width="48" height="20" fill="#27194f" />
+              <rect x="28" y="52" width="7" height="12" rx="1" fill="#ffc66e" />
+              <rect x="40" y="52" width="12" height="12" rx="1" fill="#ffe1a4" />
+              <rect x="57" y="52" width="7" height="12" rx="1" fill="#ffc66e" />
+              <path d="M-2 72 Q46 53 94 72 Q70 78 46 77 Q22 78 -2 72 Z" fill="#1b113c" stroke="#efa870" stroke-width="1" />
+              <rect x="14" y="76" width="64" height="24" fill="#221646" />
+              <rect x="22" y="81" width="9" height="14" rx="1" fill="#ffbf66" />
+              <rect x="38" y="81" width="16" height="14" rx="1" fill="#ffdca0" />
+              <rect x="61" y="81" width="9" height="14" rx="1" fill="#ffbf66" />
+            </g>
+            <circle cx="155" cy="182" r="3" fill="#ffcf82" />
+            <circle cx="182" cy="176" r="3.5" fill="#ffdca0" />
+            <circle cx="292" cy="166" r="4" fill="#ffcf82" />
+          </svg>
+          <div class="lock-lake-water">
+            <div class="lock-water-shimmer lock-water-shimmer--moon"></div>
+            <div class="lock-water-shimmer lock-water-shimmer--palace"></div>
+          </div>
+          <div class="lock-wooden-railing"></div>
+          <div class="lock-stone-deck"></div>
+          <svg class="lock-tree-svg" viewBox="0 0 380 620" fill="none">
+            <path
+              d="M-10 620 C14 520, 26 420, 22 300 C18 205, 8 115, 72 52 C110 18, 175 10, 245 14"
+              stroke="#261329"
+              stroke-width="36"
+              stroke-linecap="round"
+            />
+            <path d="M24 285 C75 215, 130 165, 196 122" stroke="#2d1732" stroke-width="14" stroke-linecap="round" />
+            <path d="M46 118 C115 74, 195 52, 315 30" stroke="#2d1732" stroke-width="12" stroke-linecap="round" />
+            <path d="M18 395 C52 365, 72 342, 92 315" stroke="#29142c" stroke-width="11" stroke-linecap="round" />
+            <g fill="#f7a8d4" opacity="0.92">
+              <circle cx="52" cy="54" r="34" />
+              <circle cx="105" cy="36" r="42" fill="#f9bede" />
+              <circle cx="164" cy="24" r="36" fill="#efb0d8" />
+              <circle cx="226" cy="28" r="32" fill="#f7a8d4" />
+              <circle cx="282" cy="22" r="24" fill="#ffc9e6" />
+              <circle cx="132" cy="84" r="30" fill="#f398c8" />
+              <circle cx="192" cy="76" r="26" fill="#fbc4e3" />
+              <circle cx="76" cy="116" r="28" fill="#ea8fc0" />
+              <circle cx="38" cy="162" r="26" fill="#f49ecc" />
+              <circle cx="152" cy="136" r="22" fill="#f9beda" />
+            </g>
+            <g class="lock-lantern-sway" transform="translate(86, 128)">
+              <line x1="26" y1="-26" x2="26" y2="8" stroke="#e4b777" stroke-width="2.2" />
+              <path d="M8 10 Q26 2 44 10 L48 18 L4 18 Z" fill="#b77f3c" stroke="#ffe19e" stroke-width="1.2" />
+              <rect x="6" y="18" width="40" height="52" rx="6" fill="url(#lanternGlow)" stroke="#f6c77a" stroke-width="2" />
+              <line x1="18" y1="18" x2="18" y2="70" stroke="#a66f30" stroke-width="1.6" />
+              <line x1="34" y1="18" x2="34" y2="70" stroke="#a66f30" stroke-width="1.6" />
+              <path d="M10 70 L42 70 L36 78 L16 78 Z" fill="#b77f3c" stroke="#ffe19e" stroke-width="1" />
+              <line x1="12" y1="78" x2="12" y2="104" stroke="#f7cf86" stroke-width="1" />
+              <circle cx="12" cy="108" r="3" fill="#ffe5a3" />
+              <line x1="26" y1="78" x2="26" y2="116" stroke="#f7cf86" stroke-width="1.2" />
+              <path d="M26 114 C21 116, 21 124, 28 124 C24 121, 24 117, 26 114 Z" fill="#ffe6a8" />
+              <line x1="40" y1="78" x2="40" y2="102" stroke="#f7cf86" stroke-width="1" />
+              <circle cx="40" cy="106" r="3" fill="#ffe5a3" />
+            </g>
+            <defs>
+              <radialGradient id="lanternGlow" cx="50%" cy="50%" r="60%">
+                <stop offset="0%" stop-color="#fffbe4" />
+                <stop offset="55%" stop-color="#ffd27a" />
+                <stop offset="100%" stop-color="#d98938" />
+              </radialGradient>
+            </defs>
+          </svg>
+          <svg class="lock-tulips-left" viewBox="0 0 230 165" fill="none">
+            <g stroke="#4b7b56" stroke-width="4" stroke-linecap="round">
+              <path d="M36 165 Q38 115 32 76" />
+              <path d="M68 165 Q70 120 76 88" />
+              <path d="M104 165 Q100 124 94 94" />
+              <path d="M138 165 Q134 134 128 112" />
+              <path d="M168 165 Q164 140 160 124" />
+            </g>
+            <path d="M24 165 Q12 126 30 105 Q38 134 36 165 Z" fill="#3a6345" />
+            <path d="M84 165 Q108 130 92 108 Q80 132 74 165 Z" fill="#467252" />
+            <path d="M18 76 C16 48, 48 48, 46 76 C40 86, 24 86, 18 76 Z" fill="#f789ba" />
+            <path d="M62 88 C60 62, 90 62, 88 88 C82 98, 68 98, 62 88 Z" fill="#c79cf4" />
+            <path d="M80 94 C78 70, 108 70, 106 94 C100 103, 86 103, 80 94 Z" fill="#f499c8" />
+            <path d="M116 112 C114 90, 140 90, 138 112 C133 120, 121 120, 116 112 Z" fill="#d3a8f8" />
+            <path d="M148 124 C146 104, 172 104, 170 124 C165 131, 153 131, 148 124 Z" fill="#f69dc9" />
+          </svg>
+          <svg class="lock-puppy-svg" viewBox="0 0 260 155" fill="none">
+            <ellipse cx="132" cy="136" rx="108" ry="16" fill="rgba(255, 224, 156, 0.28)" />
+            <ellipse cx="110" cy="108" rx="68" ry="34" fill="url(#pupCream)" />
+            <circle cx="152" cy="92" r="32" fill="url(#pupHead)" />
+            <path d="M126 78 C110 86, 108 110, 124 114 C134 114, 138 96, 136 80 Z" fill="#dfc4a0" />
+            <path d="M174 78 C190 88, 190 112, 176 114 C168 112, 166 96, 168 80 Z" fill="#dfc4a0" />
+            <path d="M114 82 L102 74 L106 88 Z" fill="#5e68b4" />
+            <path d="M114 82 L124 72 L122 86 Z" fill="#7782cf" />
+            <circle cx="114" cy="82" r="4" fill="#909be2" />
+            <path d="M142 92 Q148 96 154 92" stroke="#422a24" stroke-width="2.3" stroke-linecap="round" />
+            <path d="M164 91 Q169 95 174 91" stroke="#422a24" stroke-width="2.3" stroke-linecap="round" />
+            <ellipse cx="163" cy="103" rx="6.5" ry="4.5" fill="#2c1916" />
+            <ellipse cx="144" cy="126" rx="18" ry="8" fill="#f7ebd8" />
+            <ellipse cx="182" cy="126" rx="18" ry="8" fill="#f7ebd8" />
+            <g transform="translate(88, 102)">
+              <circle cx="24" cy="24" r="24" fill="rgba(255, 224, 140, 0.36)" />
+              <path
+                d="M24 4 L29.5 16.5 L43 18 L32.8 27 L35.5 40.5 L24 33.8 L12.5 40.5 L15.2 27 L5 18 L18.5 16.5 Z"
+                fill="url(#pawStarGrad)"
+                stroke="#fff7d4"
+                stroke-width="1.2"
+                stroke-linejoin="round"
+              />
+            </g>
+            <defs>
+              <radialGradient id="pupCream" cx="45%" cy="35%" r="65%">
+                <stop offset="0%" stop-color="#fff8ed" />
+                <stop offset="65%" stop-color="#edd8be" />
+                <stop offset="100%" stop-color="#cba988" />
+              </radialGradient>
+              <radialGradient id="pupHead" cx="42%" cy="36%" r="65%">
+                <stop offset="0%" stop-color="#fffaf2" />
+                <stop offset="70%" stop-color="#eed8be" />
+                <stop offset="100%" stop-color="#d3b290" />
+              </radialGradient>
+              <linearGradient id="pawStarGrad" x1="8" y1="6" x2="40" y2="42">
+                <stop offset="0%" stop-color="#fffbe0" />
+                <stop offset="100%" stop-color="#ffcb66" />
+              </linearGradient>
+            </defs>
+          </svg>
+          <svg class="lock-tulips-right" viewBox="0 0 280 205" fill="none">
+            <g stroke="#4a7753" stroke-width="3.5" stroke-linecap="round">
+              <path d="M22 205 Q24 172 20 150" />
+              <path d="M58 205 Q58 170 62 146" />
+              <path d="M92 205 Q92 174 88 152" />
+              <path d="M126 205 Q124 176 122 158" />
+            </g>
+            <path d="M10 150 C9 130, 32 130, 30 150 C25 157, 15 157, 10 150 Z" fill="#f39ac7" />
+            <path d="M50 146 C49 124, 74 124, 72 146 C66 154, 56 154, 50 146 Z" fill="#c99df5" />
+            <path d="M77 152 C76 132, 99 132, 97 152 C92 159, 82 159, 77 152 Z" fill="#f69bc8" />
+            <path d="M112 158 C111 140, 132 140, 130 158 C126 164, 116 164, 112 158 Z" fill="#d4a9f9" />
+            <g transform="translate(152, 42)">
+              <ellipse cx="52" cy="148" rx="54" ry="12" fill="rgba(255, 224, 148, 0.34)" />
+              <rect x="14" y="26" width="76" height="118" rx="22" fill="rgba(235, 224, 255, 0.16)" stroke="rgba(255, 244, 255, 0.56)" stroke-width="2" />
+              <ellipse cx="52" cy="96" rx="30" ry="38" fill="rgba(255, 220, 132, 0.36)" />
+              <path d="M36 74 L39 81 L46 82 L41 87 L42 94 L36 90 L30 94 L31 87 L26 82 L33 81 Z" fill="#fff4be" />
+              <path d="M64 68 L67 75 L74 76 L69 81 L70 88 L64 84 L58 88 L59 81 L54 76 L61 75 Z" fill="#ffe18c" />
+              <path d="M48 96 L52 104 L61 105 L54 111 L56 120 L48 115 L40 120 L42 111 L35 105 L44 104 Z" fill="#fff8d6" />
+              <path d="M70 104 L73 111 L80 112 L75 117 L76 124 L70 120 L64 124 L65 117 L60 112 L67 111 Z" fill="#ffd978" />
+              <path d="M32 114 L35 120 L42 121 L37 125 L38 132 L32 128 L26 132 L27 125 L22 121 L29 120 Z" fill="#ffebaa" />
+              <rect x="22" y="42" width="6" height="84" rx="3" fill="rgba(255, 255, 255, 0.32)" />
+              <rect x="24" y="10" width="56" height="16" rx="5" fill="#d3a36a" stroke="#ffe4b5" stroke-width="1.2" />
+              <rect x="22" y="29" width="60" height="7" rx="3.5" fill="#9a72dc" />
+              <path d="M50 32 C34 22, 30 38, 46 36 Z" fill="#b48ef2" />
+              <path d="M54 32 C70 22, 74 38, 58 36 Z" fill="#b48ef2" />
+              <circle cx="52" cy="33" r="4" fill="#c7a8fa" />
+            </g>
+            <path d="M250 205 Q252 170 248 148" stroke="#4a7753" stroke-width="4" stroke-linecap="round" />
+            <path d="M236 148 C235 126, 262 126, 260 148 C254 156, 242 156, 236 148 Z" fill="#f398c8" />
+          </svg>
+      </div>
+      <div class="lock-scenery-vignette" aria-hidden="true"></div>
+      <div class="lock-center-scrim" aria-hidden="true"></div>
+      <canvas id="lock-sky-canvas" class="lock-sky-canvas" aria-hidden="true"></canvas>
+      <div class="lock-hanging-tag font-handwritten" aria-hidden="true"><span class="lock-tag-peg"></span>Unlock<br />the magic... ♡</div>
+
+      <div class="lock-ref-overlay">
+        <div style="margin-bottom:-0.15rem;" aria-hidden="true">
+          <svg width="46" height="28" viewBox="0 0 46 28" fill="none">
+            <path d="M7 22L11 8L23 16L35 8L39 22H7Z" stroke="#fff0cb" stroke-width="1.5" fill="rgba(255,240,203,0.14)" stroke-linejoin="round" />
+            <circle cx="11" cy="6.5" r="1.8" fill="#fff0cb" /><circle cx="23" cy="5.5" r="2.1" fill="#fff0cb" /><circle cx="35" cy="6.5" r="1.8" fill="#fff0cb" />
+          </svg>
+        </div>
+
+        <div class="lock-orbital-title">
+          <svg class="lock-orbit-ring" viewBox="0 0 380 120" fill="none" aria-hidden="true">
+            <ellipse cx="190" cy="60" rx="156" ry="40" transform="rotate(-8 190 60)" stroke="rgba(255,242,208,0.68)" stroke-width="1.2" />
+            <path d="M26 68L29 60L32 68L40 71L32 74L29 82L26 74L18 71Z" fill="#fff2cb" />
+            <path d="M342 46L345 38L348 46L356 49L348 52L345 60L342 52L334 49Z" fill="#fff2cb" />
+          </svg>
+          <h1 class="font-script lock-passkey-heading">Passkey</h1>
+        </div>
+
+        <p class="font-poetic lock-headline">A little effort... for a lifetime of happiness ♡</p>
+        <p class="font-poetic lock-subheadline">Can you unlock the surprise?</p>
+
+        <form id="passkey-form" style="width:100%;display:flex;flex-direction:column;align-items:center;">
+          <div class="lock-pill-row">
+            <svg class="lock-heart-arrow" viewBox="0 0 70 46" fill="none" aria-hidden="true">
+              <path d="M14 14 C8 6, 22 4, 22 14 C22 22, 10 24, 10 15 C10 10, 20 8, 28 24 C34 34, 48 34, 62 32" stroke="#fff2eb" stroke-width="1.6" stroke-linecap="round" />
+              <path d="M55 27 L63 32 L56 37" stroke="#fff2eb" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" />
+            </svg>
+            <div class="lock-ref-pill">
+              <span class="lock-star-icon">★</span>
+              <input id="passkey-input" class="lock-input" type="password" placeholder="Enter Passkey..." autocomplete="off" />
+              <button type="button" id="toggle-eye" class="lock-eye-btn" aria-label="Toggle passkey visibility">👁</button>
+            </div>
+          </div>
+          <button type="submit" id="lock-submit-btn" class="lock-subtle-submit hidden">Unlock Surprise ♡</button>
+          <p id="passkey-error" class="lock-error hidden"></p>
+        </form>
+
+        <button type="button" id="toggle-hint" class="lock-hint-line">💡 Hint: What do we call Gold in Telugu?</button>
+        <p id="hint-extra" class="lock-hint-extra hidden">Think of the sweet Telugu word for Gold ♡</p>
+
+        <div class="lock-footer-bow">
+          <span class="lock-bow-line"></span>
+          <span style="font-size:0.95rem;color:#ffe3ef;">⋈</span>
+          <span class="lock-bow-line"></span>
+        </div>
+        <p class="font-poetic lock-birthday-footer">Happy Birthday, Vaishu ♡</p>
+      </div>
+    </section>
+
+    <!-- 2. UNLOCKED CHAPTER-GATED STORY (Continuous scroll inside each chapter + intentional Chapter transition) -->
+    <div id="story-root" class="hidden">
+      <div class="unified-backdrop" aria-hidden="true"></div>
+      <div class="unified-backdrop-veil" aria-hidden="true"></div>
+      <canvas id="ambient-petals-canvas" aria-hidden="true"></canvas>
+
+      <!-- CHAPTER 1: VAISHU'S 18TH BIRTHDAY UNIFIED CONTINUOUS LETTER -->
+      <section data-chapter="0" class="story-chapter">
+        <article class="wish-unified-letter-card">
+          <div style="text-align:center;margin-bottom:2rem;">
+            <span class="section-tag">Episode I · December 26</span>
+            <h1 class="wish-episode-title font-display">🌷 A NEW CHAPTER, A BEAUTIFUL NEW SEASON… ✨</h1>
+          </div>
+
+          <div class="wish-visual-duo">
+            <div class="vaishu-original-frame">
+              <div class="vaishu-photo-matte">
+                <img src="./public/images/vaishu%20wish.jpeg" alt="Vaishu birthday photo" class="vaishu-unaltered-img" />
+              </div>
+              <span class="font-poetic" style="display:block;margin-top:0.55rem;font-style:italic;color:#6b4e84;">Vaishu 💗</span>
+            </div>
+
+            <div style="text-align:center;">
+              <div class="rk-arch-frame">
+                <img src="./public/images/radha%20krishna.jpeg" alt="Radha and Krishna devotional artwork" class="rk-sanctuary-img" />
+              </div>
+              <span class="font-poetic" style="display:block;margin-top:0.55rem;font-style:italic;color:#7c4c26;">Radha Krishna’s Grace &amp; Blessings 🪷</span>
+            </div>
+          </div>
+
+          <div style="display:flex;align-items:center;justify-content:center;gap:0.85rem;color:#b4789c;margin-bottom:2rem;" aria-hidden="true">
+            <span style="width:90px;height:1px;background:linear-gradient(90deg,transparent,rgba(164,118,178,0.48),transparent);"></span>
+            <span>✦</span>
+            <span style="width:90px;height:1px;background:linear-gradient(90deg,transparent,rgba(164,118,178,0.48),transparent);"></span>
+          </div>
+
+          <div class="wish-continuous-letter font-poetic">
+            <p class="wish-letter-p" style="font-style:italic;color:#46325e;">
+              To the girl who deserves a moon that never stops glowing, sunsets that never get boring, and a life more beautiful than any story ever written…
+            </p>
+
+            <p class="wish-letter-p">
+              To the girl blessed with beauty, brains and a dream of wearing a white coat — may she never lose the little childish heart that makes her so special. 🤍 The girl who blessed with beauty with brain 🧿.. Whoo iss shee???
+              <br />
+              <strong style="display:inline-block;margin-top:0.35rem;color:#6b2d62;">My favourite and only speciallll Friend vaishhhuuu maaa💗✨️</strong>
+            </p>
+
+            <p class="wish-letter-p font-display" style="font-size:clamp(1.55rem,3.6vw,2.2rem);font-weight:700;color:#8f3e6e;">
+              Happppyyyy 18th VAISHHUUU 💗
+            </p>
+
+            <p class="wish-letter-p">
+              Eighteen years of grace. A lifetime of blessings. Welcome to your most beautiful chapter yet! 👑
+              <br />
+              <span style="display:inline-block;margin-top:0.2rem;font-style:italic;font-weight:600;color:#7c4c26;">Eighteen looks like a Perfect Crown upon uh</span>
+            </p>
+
+            <p class="wish-letter-p" style="color:#4d2e68;">
+              May Radha Krishna guide your every step, keep your smile bright and make every dream closer to reality.
+            </p>
+
+            <p class="wish-letter-p">
+              To  little Sang Zhi, may your Season 18 be sweeter than your favourite C-drama, brighter than the moon and filled with beautiful plot twists.
+            </p>
+
+            <p class="wish-letter-p font-display" style="font-size:clamp(1.18rem,2.4vw,1.42rem);font-weight:600;color:#3d285d;">
+              Future Doctor. Forever a star. 🩺⭐
+            </p>
+
+            <p class="wish-letter-p">
+              May the girl who dreams of healing hearts one day become the reason countless hearts find hope.
+            </p>
+
+            <p class="wish-letter-p font-display" style="font-size:clamp(1.38rem,3vw,1.88rem);font-weight:700;color:#6b3b7d;">
+              LET YOUR SEASON 18 BEGIN! 🎬💗
+            </p>
+
+            <p class="wish-letter-p" style="font-style:italic;color:#3d2c56;">
+              And this is only the beginning…
+              <br />
+              A little more magic, a few surprises and some special memories are waiting for you inside. 🌙🌷
+            </p>
+          </div>
+
+          <div class="chapter-end-gate">
+            <div class="chapter-end-divider"><span></span><span>✦</span><span></span></div>
+            <p class="font-poetic" style="font-size:1.25rem;font-style:italic;color:#5b4573;margin:0 0 1.25rem;">
+              The curtain rises gently—every moment, letter, song, and star waiting inside is yours.
+            </p>
+            <button type="button" class="btn-chapter-continue" onclick="goChapter(1)">Continue to Chapter 2 · Moments →</button>
+          </div>
+        </article>
+      </section>
+
+      <!-- CHAPTER 2: FULL-PAGE PHOTOGRAPHIC STORY (C-Drama Sunlit Arch + memory1.jpeg + Exact Message) -->
+      <section data-chapter="1" class="story-chapter page2-photo-story-section hidden">
+        <div class="page2-cdrama-backdrop" aria-hidden="true">
+          <span class="page2-sunbeam"></span>
+          <span class="page2-dusk-orb page2-dusk-orb--one"></span>
+          <span class="page2-dusk-orb page2-dusk-orb--two"></span>
+          <span class="page2-petal-mote page2-petal-mote--1">✦</span>
+          <span class="page2-petal-mote page2-petal-mote--2">✿</span>
+          <span class="page2-petal-mote page2-petal-mote--3">✦</span>
+        </div>
+
+        <div class="page2-story-layout">
+          <figure class="page2-hero-photo-col scroll-reveal">
+            <div class="page2-cdrama-arch-bg" aria-hidden="true"></div>
+            <div class="page2-photo-canvas">
+              <img
+                src="./public/images/memory1.jpeg"
+                data-fallbacks="./public/images/memory1.jpg|./public/images/Memory%201.jpeg|./public/images/Memory%201.jpg"
+                onerror="tryImgFallback(this)"
+                alt="A cherished moment"
+              />
+            </div>
+          </figure>
+
+          <div class="page2-scrolling-prose-col">
+            <p class="page2-prose-p font-poetic scroll-reveal" style="font-size:clamp(1.45rem,2.6vw,1.8rem);font-weight:600;color:#5d346b;">Hey Vaishuma! 💗</p>
+            <p class="page2-prose-p font-poetic scroll-reveal">There's something special inside this for you. I've been waiting for a long time to share it with you. Due to a few errors, I couldn't get it processed earlier. Sorry about that!</p>
+            <p class="page2-prose-p font-poetic scroll-reveal">For now, just enjoy your day. I don't want to say too much or make this any longer. Haha, you might get bored! Maybe the letter might feel a little boring while reading, but please take a little time to go through it. Read every single word I've written and try to understand the thoughts and emotions I've kept in it.</p>
+            <p class="page2-prose-p font-poetic scroll-reveal">There might be a few spelling mistakes or moments where I couldn't express my words properly. Just ignore those, haha. But don't miss the positivity and happiness behind them.</p>
+            <p class="page2-prose-p font-poetic scroll-reveal">Keep smiling, chase all your dreams, explore new things and make this year full of beautiful memories.</p>
+            <p class="page2-prose-p font-poetic scroll-reveal">Welcome to Chapter 18, Vaishu! A brand-new season, with many more episodes, surprises and beautiful moments waiting ahead. ✨</p>
+            <p class="page2-prose-p font-poetic scroll-reveal">Now, scroll down to the next part. It's a little idea I came up with around three months ago, and I've been waiting for this moment to share it with you.</p>
+            <p class="page2-prose-p page2-prose-p--closing font-poetic scroll-reveal">Enjoy every bit of your day, Vaishuuuuu 💗</p>
+          </div>
+        </div>
+
+        <div class="chapter-end-gate" style="position:relative;z-index:2;">
+          <div class="chapter-end-divider"><span></span><span>✦</span><span></span></div>
+          <p class="font-poetic" style="font-size:1.25rem;font-style:italic;color:#5b4573;margin:0 0 1.25rem;">Some feelings fit inside photographs. The rest only belong on paper, written in ink.</p>
+          <button type="button" class="btn-chapter-continue" onclick="goChapter(2)">Continue to Chapter 3 · A Written Story →</button>
+        </div>
+      </section>
+
+            <!-- CHAPTER 3: A WRITTEN STORY (Fold-Out Starry Scrapbook Scroll: letter1 -> complete PDF letter + letter2 -> letter3 & letter4 floating Polaroids) -->
+      <section data-chapter="2" class="story-chapter hidden">
+        <div class="section-intro-banner">
+          <span class="section-tag">Chapter III · Handwritten Letter</span>
+          <h2 class="cinema-heading">A Written Story</h2>
+          <p class="cinema-subline">One continuous page—written slowly, read without haste.</p>
+        </div>
+
+        <div class="scrapbook-scroll-ribbon">
+          <span class="scrapbook-doodle scrapbook-doodle--tl" aria-hidden="true">🧿</span>
+          <span class="scrapbook-doodle scrapbook-doodle--tr" aria-hidden="true">🎀</span>
+
+          <figure class="letter-photo-stage scroll-reveal">
+            <div class="letter-photo-frame">
+              <span class="letter-polaroid-tape" aria-hidden="true"></span>
+              <img
+                src="./public/images/letter1.jpeg"
+                data-fallbacks="./public/images/letter1.jpg|./public/images/Letter1.jpeg|./public/images/Letter1.jpg"
+                onerror="tryImgFallback(this)"
+                alt="Opening photograph for the handwritten letter"
+              />
+            </div>
+          </figure>
+
+          <article class="scrapbook-paper-scroll">
+            <span class="scrapbook-sticker scrapbook-sticker--bandaid" aria-hidden="true">🩹</span>
+            <span class="scrapbook-sticker scrapbook-sticker--mail" aria-hidden="true">💌</span>
+            <span class="scrapbook-sticker scrapbook-sticker--tulips" aria-hidden="true">🌷</span>
+            <span class="scrapbook-sticker scrapbook-sticker--teddy" aria-hidden="true">🧸</span>
+            <h3 class="font-handwritten" style="margin:0 0 1.2rem;font-size:2.2rem;color:#5e3d7a;">Dear vaishuuu</h3>
+            <p class="font-handwritten" style="font-size:1.48rem;line-height:1.58;margin:0 0 1.05rem;color:#271d36;">Finallyyy u became 18 today see malla malla wish chesindhi cheya 😅lets start from the start back to 5yrs ago 2021 ending.. hahaha i saw a girl in tution who was sitting in my front and enjoying with frnds instead of studying doing everything nuvu adhi nik chusinapudu keli suskuta ne kusuna... oreyy negitive lo ankoku apudu nen eh 9th class😂 i mean who she curiosity unde telsu kqda class 8 9 ela untunde khatam ah roj tarvata dailly tution ostunde nik sudadaniki😂 lele sadvadaniki i used to come daillyy navadam tution lo nd tirgadam tution aipoinaka ala ila sustunde dare chesi matadlam ankute oka bayam arey ah pilla range ra nayana ame oil petina kuda ah skin glow enti moham midha ne de aneste aura minus aitadhi ani em mataldlednu🥲... but suuddenlllyy one day ma batch vaishnavi kept ur snap khatam ni acc unde dare chesi req petina and guss what req accepted 😭😭 mela melaga kuda ana apude chala close ainam ela ainam nik kuda telsu nak kuda telsu😭 i was dumb re that time mind lekunde ela convo start cheyali anii... ala ila chat cheskuta unam tution lo oka sar hi annan anthey inko oka sar kuda edo anan my 10th started khatam tution eladam agipondhi not admiring uh kuda chance lekunde heheh slowly slowly msgs taginai kani bond tagaledhu ala ila oka roj cheoinav maybe u will join pioneers schl khatam khatam na exictmemt agaledhuuu kani lopala unde okati ki arey last yr she wont come ani ala ne aindhiiiii... na 10th aipoindhi nen busy aipoina ni 10th nadustundhi nuvu busyy but stories apudo eppudo petutunde but mostly radha krisha ekuva petutunde ig... but nen inter lo malla suger maths ochina nik entha adguna ante literally vinlevuu ralevu 😅actually nik chala long aitadhi anav aina sare mi thamdu ki tiskoni ra adhi idhi class 10th ns sir maths that this fullu said but u not listened... then nen replies became late last yr 10th frnds busy ala ila.. i thought this is end igha malla 10th boards gurinchi mataldkunam then results came bipic tiskuna annav nrn aina siggulekunda rudram ankuna pandu clg igha hstl eltadhi ostuna msgs kuda raav ankuna ala ne aindhi sodhi laga undhi emo but letter kada vaishuuuu start eh sodhi undhi antava😂...</p>
+            <p class="font-handwritten" style="font-size:1.48rem;line-height:1.58;margin:0 0 1.05rem;color:#271d36;">But seriously nen inter first hr fail ainapudu depression lo unapudu chepalen just note petina who thinks are mh close frnd send me req to ahmedarhaan😂😭 nibbba ahmed kani nuvu petinav igha agipoindhi nen eh apud apud msg chestunde nuvu dekakunde🤕 my birthday month before gng u wished me😭😭 before kuda nuve wish chesav..</p>
+            <p class="font-handwritten" style="font-size:1.48rem;line-height:1.58;margin:0 0 1.05rem;color:#271d36;">Ur the mosstt beautiful gkrll i had ever seen ig umm family lo chusa mummy val valu count lo raru kada actress antar val pedaolu nen nik chusinpudu keli aite nuve...</p>
+            <p class="font-handwritten" style="font-size:1.48rem;line-height:1.58;margin:0 0 1.05rem;color:#271d36;">Daani tarvatha nuvu hostel ki vellipoinav . My second year started, life lo busy aipoina , nuvvu nee life lo busy aipoinav. Nuvvu somehow intiki vasthunde kanj but eppudu vasthunnavo kuda naaku sarigga teliyakumda</p>
+            <p class="font-handwritten" style="font-size:1.48rem;line-height:1.58;margin:0 0 1.05rem;color:#271d36;">But later, suddenly nee birthday vachindi, December 26th, 10 o'clock anukunta. Permission teesukoni, literally manam close kuda sarigga lemu kani bday video edit chesina 😂Edit chesinaka "Can I keep this as a story? Can I save this snap?" ani adigina😂🤣</p>
+            <p class="font-handwritten" style="font-size:1.48rem;line-height:1.58;margin:0 0 1.05rem;color:#271d36;">Appudu nuvvu, "Aa, okay, parledu, pettu" annav. Wowww, wowww, wowww anann nenu! 😂</p>
+            <p class="font-handwritten" style="font-size:1.48rem;line-height:1.58;margin:0 0 1.05rem;color:#271d36;">Adhey ippudu entha manchi editing nerchkunan nenu kani close unaka kuda pampav nee pichii.. nak picchhi antuna 😅.. andar adgunar avr ame avr ame junr junr anann..</p>
+            <p class="font-handwritten" style="font-size:1.48rem;line-height:1.58;margin:0 0 1.05rem;color:#271d36;">Khatam end igha mana msgs</p>
+            <p class="font-handwritten" style="font-size:1.48rem;line-height:1.58;margin:0 0 1.05rem;color:#271d36;">After your birthday, New Year vachindhi, and then mana madhya malli gap vachindhi. Gatham aipoyindhi 2025 lo sarigga matladukolemu. Starting lo January, February, and the worst month of my life, March. Vachindhi kada March...</p>
+            <p class="font-handwritten" style="font-size:1.48rem;line-height:1.58;margin:0 0 1.05rem;color:#271d36;">I don't know, aa time lo naa feelings ela unde ani cheppalanna, express cheyadam kuda raadhu. It's a time which I cannot express, and no one can understand that.</p>
+            <p class="font-handwritten" style="font-size:1.48rem;line-height:1.58;margin:0 0 1.05rem;color:#271d36;">Daddy... Daani tarvatha exams avi ivi unde, then life vere la aipoyindhi. Sudden ga oka roju nee story chusi text chesina, "Gurthunda?" Stared igha</p>
+            <p class="font-handwritten" style="font-size:1.48rem;line-height:1.58;margin:0 0 1.05rem;color:#271d36;">Slowly slowly mana chats chala close aainai..</p>
+            <p class="font-handwritten" style="font-size:1.48rem;line-height:1.58;margin:0 0 1.05rem;color:#271d36;">Oka roju nuvvu nuvvu nuvvu he.. that boy nee friend gurinchi share chesav. Later adhi discuss cheskunnam and suddenly nuvvu hostel ki vellipoinav Nenu ABP ki call chestha, ani anna. Nuvvu antahledh annav</p>
+            <p class="font-handwritten" style="font-size:1.48rem;line-height:1.58;margin:0 0 1.05rem;color:#271d36;">Ala oka gap vachindhi, 10 to 15 days. I missed you so much, so much, so much.</p>
+            <p class="font-handwritten" style="font-size:1.48rem;line-height:1.58;margin:0 0 1.05rem;color:#271d36;">And suddenly oka ammayi naa private account ki text chesindhi, "Hello sir, gurtunama?" ani. I was like, "Mera piya ghar aaya!" 😭😂</p>
+            <p class="font-handwritten" style="font-size:1.48rem;line-height:1.58;margin:0 0 1.05rem;color:#271d36;">From that everything changed. My whole everything, to be honest, everything changed. Nenu mundhu chese konni things cheyadam aapesa. Mostly neeke replies istunde. Two minutes lo reply istha ani cheppa, alane chestunde kuda. Kani later konchem late avvadam start ayyindhi. Sorry for that once again.</p>
+            <p class="font-handwritten" style="font-size:1.48rem;line-height:1.58;margin:0 0 1.05rem;color:#271d36;">Anyways, aa chats lo, ala matladukuntu manake teliyakunda mana madhya chala close bond form ayyindhi. Slowly, slowly, slowly, chala ekkuva chat cheskunevallam. Ala online friends madhya unde kopalu, alagadam start ayyayi. Ee topic manam later discuss cheddam. 😂</p>
+            <p class="font-handwritten" style="font-size:1.48rem;line-height:1.58;margin:0 0 1.05rem;color:#271d36;">RCB trophy gelichindhi kada! Gurthundha? Nuvvu snap, nenu snap, waiting, waiting, edavadam, adhi idhi... entha maja unde😂🩷</p>
+            <p class="font-handwritten" style="font-size:1.48rem;line-height:1.58;margin:0 0 1.05rem;color:#271d36;">But aa time lo manam prathi second everything share cheskunevallam. Naaku gurthundhi, nuvvu Harshith tho kalavadaniki school ki vellinappudu. Akkadiki vellinaka messages, seen lo odleshinav kopam came</p>
+            <p class="font-handwritten" style="font-size:1.48rem;line-height:1.58;margin:0 0 1.05rem;color:#271d36;">Daanikante mundhu nenu Babai intlo unnappudu kuda alane alagadalu. Sarigga replies ivvakapothe kopam padav Everything was a happiness!</p>
+            <p class="font-handwritten" style="font-size:1.48rem;line-height:1.58;margin:0 0 1.05rem;color:#271d36;">Ahhh, nenu Babai intiki vellinappudu, literally nenu return vachaka one week varaku nannu ignore chesav, endhukante appudu nenu ninnu ignore chesanu ani. Rey pichhi, nenu ignore cheyaledhu! Appudu busy unde, intlo network kuda undedhi kaadhu. 😂</p>
+            <p class="font-handwritten" style="font-size:1.48rem;line-height:1.58;margin:0 0 1.05rem;color:#271d36;">Ala ila ayyaka malli start ayyindhi. Nuvvu nee dramas lo busy aipoyav. Asalu reply kuda cheyalekapoyedaanivi. Nenu chala wait chesevadini. No, eamceT exam!</p>
+            <p class="font-handwritten" style="font-size:1.48rem;line-height:1.58;margin:0 0 1.05rem;color:#271d36;">Result roj gurthundha? Nenu bike drive chesthunna. Nuvvu text chesav. Nuvvu important ani cheppa. Bike driving videos, rain videos anni neeku pampisthu, intiki vellevaraku neetho chat chestha ani cheppa. Literally GSM Mall nunchi Sangareddy Chowrastha varaku manam chat cheskuntu vellam. 😭</p>
+            <p class="font-handwritten" style="font-size:1.48rem;line-height:1.58;margin:0 0 1.05rem;color:#271d36;">Next day EAMCET exam undhi. Nenu totally tired aipoyanu. MSET exam gap lo nenu SADUVUTALENU ani nannu tittav. 😂 Nenu nidrapoledu. Na meedha konchem kopam kuda unde, reason neeku telusu, naaku telusu.</p>
+            <p class="font-handwritten" style="font-size:1.48rem;line-height:1.58;margin:0 0 1.05rem;color:#271d36;">But Ammamma... naa grandmother's death. Nii mundhu rendu sarlu edchav" ani cheppav. Appudu naaku gurthu raledhu. But ippudu gurthochindhi. First time nenu nee mundhu edchindhi ade. Yes... 💗</p>
+
+            <figure class="letter-inline-photo">
+              <div class="letter-inline-photo-inner">
+                <span class="letter-polaroid-tape" aria-hidden="true"></span>
+                <img
+                  src="./public/images/letter2.jpeg"
+                  data-fallbacks="./public/images/letter2.jpg|./public/images/Letter2.jpeg|./public/images/Letter2.jpg"
+                  onerror="tryImgFallback(this)"
+                  alt="A quiet photograph tucked inside the letter"
+                />
+              </div>
+            </figure>
+
+            <p class="font-handwritten" style="font-size:1.48rem;line-height:1.58;margin:0 0 1.05rem;color:#271d36;">And how that chatting started. See, aa time lo nenu GC lo unna. I accepted, but you were important to me. Slowly slowly manam close ayyamu, but distance matram alane unde, totally because nuvvu USC dramas chusthu, no fast replies, etc.</p>
+            <p class="font-handwritten" style="font-size:1.48rem;line-height:1.58;margin:0 0 1.05rem;color:#271d36;">Then June 3 night, June 4, 12 o'clock ki we said morning...</p>
+            <p class="font-handwritten" style="font-size:1.48rem;line-height:1.58;margin:0 0 1.05rem;color:#271d36;">Naakante mundu gurinchi gurthunda? Like manam everything share cheskunevallam. Nenu perfect avthanu and I will try anna. Nenu perfect,lekunde ... naaku change ki tym padad , change ayina, adi kuda anna nenu. Perfect aituna ani</p>
+            <p class="font-handwritten" style="font-size:1.48rem;line-height:1.58;margin:0 0 1.05rem;color:#271d36;">Like naa past gurinchi, part frndship gurinchi, naaku... complete ayedi, everything anna.</p>
+            <p class="font-handwritten" style="font-size:1.48rem;line-height:1.58;margin:0 0 1.05rem;color:#271d36;">And I said you</p>
+            <p class="font-handwritten" style="font-size:1.48rem;line-height:1.58;margin:0 0 1.05rem;color:#271d36;">June 4 topic. June 4 ki edo voice message pettina. Aa voice message entha nacchindi ante, "This is my favorite video, pettuko" annav. Aa roju night you took my phone number. Nenu naa number icha. I really expected you will call on 11th June. That... most awaited day was 11th June.</p>
+            <p class="font-handwritten" style="font-size:1.48rem;line-height:1.58;margin:0 0 1.05rem;color:#271d36;">Hostel ki vellinappudu, nenu em chesano raayadam start chesa, because adhi naa habit aipoyindi. Daily edo okati cheppadam, adhi oka habit aipoyindi.</p>
+            <p class="font-handwritten" style="font-size:1.48rem;line-height:1.58;margin:0 0 1.05rem;color:#271d36;">So ala nenu notes lo raasukuntunde, phone lo. Ala ila matladukuntu untunde, notes lo raasukuntunde. Em chesina, em chesina ani.</p>
+            <p class="font-handwritten" style="font-size:1.48rem;line-height:1.58;margin:0 0 1.05rem;color:#271d36;">Daani tarvatha call chesinav. Aa words malli palika, malli nuvvu vachipoyinattu.</p>
+            <p class="font-handwritten" style="font-size:1.48rem;line-height:1.58;margin:0 0 1.05rem;color:#271d36;">After that again next day you called, 12th June. Literally I cried whole day. Literally I cried whole day. Evening 5:30 ki I got a call.</p>
+            <p class="font-handwritten" style="font-size:1.48rem;line-height:1.58;margin:0 0 1.05rem;color:#271d36;">"Hello, Happy Birthday!"</p>
+            <p class="font-handwritten" style="font-size:1.48rem;line-height:1.58;margin:0 0 1.05rem;color:#271d36;">I was like no smile. Aa roju antha hurt ayya because I lost my grandfather and my Peddaddy got fainted. I was so tense, but I ended up upon this smile, literally ela chepali ah roj nak em ardam kaledhu nen nduku smile ichina adhi kuda teliyadhuuuu but i felt happpyy on that day... igha dinn tarbata story motham telsu kada sodhii chepa but koni koni chepta june lo konchm eh calls july lo not mari antha aug lo aite intiki ochinav khatam start igha late replys but home function aipoinaka we started night callls the best memories of my life i just wanted to become ur perfect friend vaishhuuuu not more than that...</p>
+            <p class="font-handwritten" style="font-size:1.48rem;line-height:1.58;margin:0 0 1.05rem;color:#271d36;">Sep gurtuunda motham manam calls sharimg all everything.. kani oct lo nik koni cheoina vinlevu na mata nak ignore chesav oka person kosam ig u later said what he is to uh but some what disappointed ala ila ainaka nuvu home prep ki ochinav u said that i was ignoring big paragraphs i was shocked.... dec u blocked me again ala ila matladakunam that time also angry on me😔🙂</p>
+            <p class="font-handwritten" style="font-size:1.48rem;line-height:1.58;margin:0 0 1.05rem;color:#271d36;">jan lo tappu chesina opukuta</p>
+            <p class="font-handwritten" style="font-size:1.48rem;line-height:1.58;margin:0 0 1.05rem;color:#271d36;">Yes, I did a mistake in January because before January I don't have trust on anyone. I can't say how I said I trust you but maybe 99% I used to trust but still 1% I won't trust anyone. Don't know. Before that I said you something but you weren't there for me. I thought, okay, everyone has their people. So I don't have anyone. That's why I thought somewhat my mind was negative. Why should I listen? Why should I listen? Then suddenly you said you cried. When you said you cried, katham. I stopped keeping stories. I said you said to stop, I said give me time. I will stop. You said okay. Don't repeat next time. I said okay, I won't repeat it next time. I did not repeat it. And later you came in February at home again ignoring my messages. Again same fight, March, IP exams. Again same. Again same. Then afterwards not listening at all. I said you forgive and also you wasn't listening. Again you forgive me in March. Again we started call March, April. And April talks. I can't forget the April talks, okay? Basically that was one of the best. I changed my whole self. I said I am changing from January but I changed my whole self from April. I was trying to change from January. Everything changed of me from April. And in the end of April, I did a mistake. I said something that I shouldn't say. That's the mistake. And in the month of March, April you used to call me three times a day. Ah, happy memories with you. May came, you came home. Again Sanu topic, we started fight. June again Sanu repeated. Ah in middle we have so many memories. We shared your 10th class things, small fourth class, fifth class, how you did skit. You shared everything. Just hostel memories, pichchi pilla, bangaram, endi, bye. Everything I am missing. Like you used to call. I used to lift the call. Anywhere I should lift the call. Night time you used to call, you used to sleep sometimes. Sometimes I used to be in class, etc. But literally I realized that it was a happy memory for me.</p>
+            <p class="font-handwritten" style="font-size:1.48rem;line-height:1.58;margin:0 0 1.05rem;color:#271d36;">June, July you was going to long term. Before that I want to say you, In June when Reneet was there, I came to pick mani i saw you. That time I guess I saw you for five seconds, not more than that. And you saw me from that day. Stop talking with me nicely. Hehheehhee just kidding</p>
+            <p class="font-handwritten" style="font-size:1.48rem;line-height:1.58;margin:0 0 1.05rem;color:#271d36;">July lo nuvvu naatho irritate avvadam start chesav. Manam mundhu ela matladukunevallamo alane matladukunevallam, but naa prathi word ni nuvvu negativity ga teesukune dannivi.</p>
+            <p class="font-handwritten" style="font-size:1.48rem;line-height:1.58;margin:0 0 1.05rem;color:#271d36;">See, nuvvu positivity tho teesukunnappudu, jokes anni chala fun ga undevu. But nuvvu everything negatively teesukunnav. Just think sometimes positive ga. Adhe issue.</p>
+            <p class="font-handwritten" style="font-size:1.48rem;line-height:1.58;margin:0 0 1.05rem;color:#271d36;">See, June lo chala topics lo nuvvu nannu forgive chesav. But malli start ayyindhi. Sare, ee one topic vadileddham.</p>
+            <p class="font-handwritten" style="font-size:1.48rem;line-height:1.58;margin:0 0 1.05rem;color:#271d36;">Then slowly slowly July vachindhi. July ending lo inko voice message valla nuvvu calls cheyadam aapesav. But seriously, nenu aa one call kosam wait chesthune unna, but nuvvu call cheyaledhu. See, nuvvu C-drama love chesthav, Bare Minimum love chesthav ani cheppav. Nenu bare minimum matrame chesa. Yes, adhi naa mistake. But hopefully nuvvu positivity tho alochisthe, nenu gift pampinchindhi, sorry cheppindhi just because nuvvu naaku important kabatti.</p>
+            <p class="font-handwritten" style="font-size:1.48rem;line-height:1.58;margin:0 0 1.05rem;color:#271d36;">Vere person aithe light teeskunta. Let them go. But nuvvu naaku important. Nuvvu naatho matladatledhu ani nenu tense ayya. Nuvve important. Andhuke antha chesa.</p>
+            <p class="font-handwritten" style="font-size:1.48rem;line-height:1.58;margin:0 0 1.05rem;color:#271d36;">How could I prove that you are important? How, how?</p>
+            <p class="font-handwritten" style="font-size:1.48rem;line-height:1.58;margin:0 0 1.05rem;color:#271d36;">But nuvvu kopam paddav. Kopam padakunda, positive ga alochinchachu kada. "Arey, veedu naa kosam chesadu. Risk ani telisina kuda, naaku kopam vasthundhi ani telisina kuda, just naatho matladataniki risk teeskunadu" ani anukovachu kada.</p>
+            <p class="font-handwritten" style="font-size:1.48rem;line-height:1.58;margin:0 0 1.05rem;color:#271d36;">November vachindhi. November lo malli intiki vachav. Nenu chala busy aipoyanu. November 20.</p>
+            <p class="font-handwritten" style="font-size:1.48rem;line-height:1.58;margin:0 0 1.05rem;color:#271d36;">See, nuvvu naatho matladali ani anukunnav ani cheppinappudu naaku chala happy anipinchindhi. Malli December 26 varaku aina nee birthday ki wish cheyadaniki chance vasthundhi ani anukunna.</p>
+            <p class="font-handwritten" style="font-size:1.48rem;line-height:1.58;margin:0 0 1.05rem;color:#271d36;">Hostel ki vellaka naaku call vachindhi. That day, I was the happiest person ever!</p>
+            <p class="font-handwritten" style="font-size:1.48rem;line-height:1.58;margin:0 0 1.05rem;color:#271d36;">And middle lo, July nunchi November madhyalo chala things unnayi cheppadaniki. Chala unsaid things unnayi. Future lo eppudaina chance vasthe anni cheptha.</p>
+            <p class="font-handwritten" style="font-size:1.48rem;line-height:1.58;margin:0 0 1.05rem;color:#271d36;">November lo nee health issue start ayyindhi. Nuvvu share cheskoledu. December first week vachindhi. Nuvvu intiki vachav. Em jarigindho emi cheppaledhu. Nenu em ayyindhi, em ayyindhi, em ayyindhi ani chala curious ga wait chesthunde vadini.</p>
+            <p class="font-handwritten" style="font-size:1.48rem;line-height:1.58;margin:0 0 1.05rem;color:#271d36;">Na meedha naake kopam vachindhi. Nuvvu share cheskovatledhu. Suddenly em jarigindho naaku telidhu. I just really don't know. Confusion!</p>
+            <p class="font-handwritten" style="font-size:1.48rem;line-height:1.58;margin:0 0 1.05rem;color:#271d36;">Malli manam baaga matladukunevallam. Malli nuvvu...</p>
+            <p class="font-handwritten" style="font-size:1.48rem;line-height:1.58;margin:0 0 1.05rem;color:#271d36;">Gurthundha ee one? Yes, adhi naa mistake. Nenu nee meedha complaint cheyatledhu. But see, chala sarlu nuvvu nannu forgive chesav. Ee sari kuda forgive chey.</p>
+            <p class="font-handwritten" style="font-size:1.48rem;line-height:1.58;margin:0 0 1.05rem;color:#271d36;">The last time.</p>
+            <p class="font-handwritten" style="font-size:1.48rem;line-height:1.58;margin:0 0 1.05rem;color:#271d36;">Neeku cheppadaniki chala unnayi. Nuvvu naaku most important.</p>
+            <p class="font-handwritten" style="font-size:1.48rem;line-height:1.58;margin:0 0 1.05rem;color:#271d36;">See, nenu ninnu vaushuu ma ani pilichindhi endhukante ardham chesuko. Nenu neeku evariki ivvani place icha....</p>
+            <p class="font-handwritten" style="font-size:1.48rem;line-height:1.58;margin:0 0 1.05rem;color:#271d36;">Again uh said monna chance istav aniiiii frnfship ki em affect padad ante mm annav nen possitive lo tiskuna adhey but suddenly motham nick name vaishu maa keli vaishnavi cgesav idk who is vaishnavi.... u fargave me vaishuu this time last time also firgive me kada</p>
+            <p class="font-handwritten" style="font-size:1.48rem;line-height:1.58;margin:0 0 1.05rem;color:#271d36;">Just a letter expressing abut misunderstanding</p>
+            <p class="font-handwritten" style="font-size:1.48rem;line-height:1.58;margin:0 0 1.05rem;color:#271d36;">Went the right side, have them on memories. Just remember the memories. How we used to talk daily three times, have fun, how we used to play through the day, have fun, how we used to do everything, how we used to take everything positively. You only said me to flirt only with you. Then I asked you, you said to flirt with you. You said first flirting. Then we used to play many games, not games, truth or dare questions. You used to, in the again I used to fear. Like that it was going on in calls also. You used to sing these songs. I am missing the days. My ears are waiting to listen to the songs. Why should? My ears are waiting to listen to the songs. How should I express you that?</p>
+            <p class="font-handwritten" style="font-size:1.48rem;line-height:1.58;margin:0 0 1.05rem;color:#271d36;">We shared many happy memories on my birthday, your messages, asking party, you said the gifts, I said, and especially your gifts, calls, our memories. Just remember that now. Last year also, 2025, you were the same version, positive version. See, a person has a negative side, positive side, negative side 10%, positive side 90%. Take it like that. And just remember happiness, how many memories we shared, how your algadam used to be, how my counseling used to be, how I used to say sorry for every small mistake, how I was there. Whenever you text, if I won't text in seconds, you would write, you would get angry on me.</p>
+            <p class="font-handwritten" style="font-size:1.48rem;line-height:1.58;margin:0 0 1.05rem;color:#271d36;">From December 28th, 29th, 2026, I started not to keep my phone on silent because of fear of something. You know I don't want to discuss that. From that day, for you only, I stopped keeping my phone on silent. Whenever you need me, just one call, one text.</p>
+            <p class="font-handwritten" style="font-size:1.48rem;line-height:1.58;margin:0 0 1.05rem;color:#271d36;">At last, I want to say this: you are the most important girl. I won't replace you in my life. I just want to be a perfect friend for you, and never ever I will try to hurt you. Many unsent messages are there, but I guess time is not there. You'll be angry. Just be happy, chase your dreams, try to become positive somewhat. Just kidding.</p>
+            <p class="font-handwritten" style="font-size:1.48rem;line-height:1.58;margin:0 0 1.05rem;color:#271d36;">May Radha Krishna's blessings always be with you. May Allah bless you. May Jesus bless you.</p>
+            <p class="font-handwritten" style="font-size:1.48rem;line-height:1.58;margin:0 0 1.05rem;color:#271d36;">You are the favourite and only special friend for me.</p>
+            <p class="font-handwritten" style="font-size:1.48rem;line-height:1.58;margin:0 0 1.05rem;color:#271d36;">You were, you are, you will always be important to me. I don't know whether next will be the same or not, but Ahmed will be the same as he is. Don't think anything negative today. Just think positive and just once remove the theme, change it to Vaishuma. Vaishu is also related to me. Please, it's a request. I'll do whatever you want, I will do. I will do whatever you want. But don't say, don't talk to you.</p>
+            <p class="font-handwritten" style="font-size:1.48rem;line-height:1.58;margin:0 0 1.05rem;color:#271d36;">See, we have just four months. January, February, March, April, May you'll be busy. No, January, February. Then March, April, May, next studies. June, rest. July, need friends. You will be busy in your life. I'll be busy in my life. So our friendship would be, if you give a chance, it could be a beautiful friendship for four to five months. When you'll go to NEET, obviously you'll forget me. Now only you are saying you'll forget, not like that. You will go to meet new friends, no time, everything new, MBBS, posh, posh, rich, like this. Nice yaar.😂😂</p>
+            <p class="font-handwritten" style="font-size:1.48rem;line-height:1.58;margin:0 0 1.05rem;color:#271d36;">I won't replace you. See, maybe what will happen after your birthday, I don't know, but 99%, there is bad negativity, 0.005% somewhat positivity there, but I don't know what will happen. Just enjoy your day, Vaishhuuu💗✨️🥳</p>
+          </article>
+
+          <div class="letter-ending-constellation scroll-reveal">
+            <span class="letter-glow-particle letter-glow-particle--a" aria-hidden="true">✦</span>
+            <span class="letter-glow-particle letter-glow-particle--b" aria-hidden="true">✧</span>
+            <span class="letter-glow-particle letter-glow-particle--c" aria-hidden="true">★</span>
+            <span class="letter-glow-particle letter-glow-particle--d" aria-hidden="true">✦</span>
+            <figure class="letter-mini-polaroid letter-mini-polaroid--left">
+              <span class="letter-polaroid-tape" aria-hidden="true"></span>
+              <div class="letter-mini-polaroid-img">
+                <img
+                  src="./public/images/letter3.jpeg"
+                  data-fallbacks="./public/images/letter3.jpg|./public/images/Letter3.jpeg|./public/images/Letter3.jpg"
+                  onerror="tryImgFallback(this)"
+                  alt="A keepsake Polaroid after the letter"
+                />
+              </div>
+              <span class="letter-mini-polaroid-star" aria-hidden="true">✦</span>
+            </figure>
+            <figure class="letter-mini-polaroid letter-mini-polaroid--right">
+              <span class="letter-polaroid-tape" aria-hidden="true"></span>
+              <div class="letter-mini-polaroid-img">
+                <img
+                  src="./public/images/letter4.jpeg"
+                  data-fallbacks="./public/images/letter4.jpg|./public/images/Letter4.jpeg|./public/images/Letter4.jpg"
+                  onerror="tryImgFallback(this)"
+                  alt="A second keepsake Polaroid after the letter"
+                />
+              </div>
+              <span class="letter-mini-polaroid-star" aria-hidden="true">✦</span>
+            </figure>
+          </div>
+        </div>
+
+        <div class="chapter-end-gate">
+          <div class="chapter-end-divider"><span></span><span>✦</span><span></span></div>
+          <p class="font-poetic" style="font-size:1.25rem;font-style:italic;color:#5b4573;margin:0 0 1.25rem;">When words rest on the page, music carries what lingers between the lines.</p>
+          <button type="button" class="btn-chapter-continue" onclick="goChapter(3)">Continue to Chapter 4 · First Song →</button>
+        </div>
+      </section>
+
+      <!-- CHAPTER 4: SONG 1 — BAIRAN ❤️ -->
+      <section data-chapter="3" class="story-chapter song-stage song-stage--bairan hidden">
+        <div class="song-atmos" aria-hidden="true">
+          <div class="bairan-cloud" style="width:260px;height:78px;top:10%;left:6%;"></div>
+          <div class="bairan-cloud" style="width:320px;height:86px;bottom:14%;right:8%;animation-delay:-5s;"></div>
+          <span class="bairan-sparkle" style="top:18%;left:22%;"></span>
+          <span class="bairan-sparkle" style="top:28%;right:18%;animation-delay:0.8s;"></span>
+          <span class="bairan-sparkle" style="bottom:26%;left:14%;animation-delay:1.5s;"></span>
+          <span class="bairan-sparkle" style="bottom:18%;right:26%;animation-delay:2.2s;"></span>
+        </div>
+        <div class="song-stage-inner">
+          <div style="text-align:center;">
+            <span class="section-tag" style="background:rgba(249,216,167,0.16);color:#f9d8a7;border-color:rgba(249,216,167,0.35);">Chapter IV · Song 1</span>
+            <h2 class="font-display" style="margin:0 0 0.3rem;color:#fff9f2;">BAIRAN ❤️</h2>
+            <p style="margin:0 0 1.1rem;color:rgba(246,234,255,0.82);font-size:0.9rem;">Dreamy sky &amp; warm dedication · public/audio/song1.mp3</p>
+            <div class="song-disc-wrap">
+              <div class="song-pulse-halo"></div>
+              <div class="song-vinyl-disc"><span style="font-size:1.45rem;color:#f9d8a7;">♫</span></div>
+            </div>
+            <div class="song-wave-bars" aria-hidden="true">
+              <span class="song-wave-bar"></span><span class="song-wave-bar"></span><span class="song-wave-bar"></span>
+              <span class="song-wave-bar"></span><span class="song-wave-bar"></span><span class="song-wave-bar"></span>
+              <span class="song-wave-bar"></span>
+            </div>
+            <div class="song-progress-wrap">
+              <div class="song-progress-track" onclick="seekSong(event, 0)"><div id="song-progress-0" class="song-progress-fill"></div></div>
+              <div class="song-time-row"><span id="song-cur-0">0:00</span><span id="song-dur-0">0:00</span></div>
+            </div>
+            <audio id="song-audio-0" preload="none" src="./public/audio/song1.mp3"></audio>
+            <button type="button" id="song-btn-0" class="btn-cinema" onclick="toggleSong(this, 0)">▶ Play Song</button>
+            <p id="song-status-0" style="margin:0.75rem 0 0;min-height:1.15em;font-size:0.82rem;color:rgba(246,234,255,0.78);"></p>
+          </div>
+          <div class="song-note-card">
+            <h3 class="font-display" style="margin:0 0 0.75rem;color:#f9d8a7;">For You, Vaishu</h3>
+            <p class="font-poetic song-msg-p">This song is exact I want to express for you, Vaishu. This whole lyrics are for you. Jo tu thodi khabar aa jaave, never you feel lonely. I am there for you. Don't think whenever you need me, I am there for you. Don't think that, arey I'm not talking with him. I won't be available for, he won't be available for me. Don't think like that. I am always there for you. This whole song lyrics I dedicate to you, Vaishu maa.</p>
+            <blockquote class="font-poetic" style="margin:0;padding-top:0.8rem;border-top:1px solid rgba(255,232,248,0.18);font-style:italic;color:#e9d7fa;">“Some songs say gently what the heart takes months to put into words.”</blockquote>
+          </div>
+        </div>
+        <div class="chapter-end-gate">
+          <div class="chapter-end-divider"><span></span><span>✦</span><span></span></div>
+          <p class="font-poetic" style="font-size:1.25rem;font-style:italic;color:#eadcf8;margin:0 0 1.25rem;">After the melody fades, there is something honest that deserves to be said clearly.</p>
+          <button type="button" class="btn-chapter-continue" onclick="goChapter(4)">Continue to Chapter 5 · Where I Could Have Done Better →</button>
+        </div>
+      </section>
+
+      <!-- CHAPTER 5: APOLOGY -->
+      <section data-chapter="4" class="story-chapter hidden">
+        <article class="apology-scroll-parchment">
+          <div style="text-align:center;margin-bottom:1.8rem;padding-bottom:1.1rem;border-bottom:1px solid rgba(186,160,212,0.3);">
+            <span class="section-tag">Chapter V</span>
+            <h2 class="cinema-heading">Where I Could Have Done Better</h2>
+            <p class="cinema-subline">Honest words, written with accountability, clarity, and respect.</p>
+          </div>
+          <p class="font-poetic" style="font-size:1.3rem;line-height:1.72;margin:0 0 1rem;">Hey Vaishu,</p>
+          <p class="font-poetic" style="font-size:1.3rem;line-height:1.72;margin:0 0 1rem;">I know things have changed a lot between us. Honestly, I don't even know how to ask you this. I know I cannot change what has already happened, but the one thing I can do is ask you for one more chance. Maybe a second chance, and hopefully a final one.</p>
+          <p class="font-poetic" style="font-size:1.3rem;line-height:1.72;margin:0 0 1rem;">I know I made mistakes. I cannot undo them, but I have realised where I went wrong. When you asked me to stop doing certain things, I should have listened to you. I don't know why I didn't understand it at that time. Maybe I was stuck in my own thoughts and didn't think enough about how you were feeling.</p>
+          <p class="font-poetic" style="font-size:1.3rem;line-height:1.72;margin:0 0 1rem;">I know you were hurt, and that matters. I should have understood your feelings then instead of realising everything this late.</p>
+          <p class="font-poetic" style="font-size:1.3rem;line-height:1.72;margin:0 0 1rem;">I won't ask you to forget the past. I just hope you won't judge everything about me only by the mistakes I made. I genuinely want to do better, not just say that I will.</p>
+          <p class="font-poetic" style="font-size:1.3rem;line-height:1.72;margin:0 0 1rem;">I still remember those days when you used to call me. Sometimes I was busy with college work, and sometimes I used to fall asleep during night calls because I was tired. I used to travel long distances and attend three tuitions, so there were days when I was exhausted.</p>
+          <p class="font-poetic" style="font-size:1.3rem;line-height:1.72;margin:0 0 1rem;">But now, when I think about it, I realise that I could have handled things better. I could have communicated properly instead of making you feel ignored. I cannot bring those moments back, and I understand that.</p>
+          <p class="font-poetic" style="font-size:1.3rem;line-height:1.72;margin:0 0 1rem;">Sometimes we realise the value of certain things only after things change. I guess I understood it a little late.</p>
+          <p class="font-poetic" style="font-size:1.3rem;line-height:1.72;margin:0 0 1rem;">I know I made mistakes more than once, and I also know that you have already forgiven me for the same matter before. That's why I don't even know whether you'll forgive me again.</p>
+          <p class="font-poetic" style="font-size:1.3rem;line-height:1.72;margin:0 0 1rem;">But Vaishu, please, if possible, give me one last chance to show you that I can do better. I don't want to disappoint you again. I want my actions to speak instead of making promises repeatedly.</p>
+          <p class="font-poetic" style="font-size:1.3rem;line-height:1.72;margin:0 0 1rem;">I'm not expecting everything to become normal overnight. I don't expect you to suddenly talk like before. Take your time. I just want an opportunity to rebuild the trust I damaged.</p>
+          <p class="font-poetic" style="font-size:1.3rem;line-height:1.72;margin:0 0 1rem;">And one thing, I genuinely miss our random conversations, silly fights, teasing, calls and all those little moments. I won't force anything, but I hope someday we can have those moments again.</p>
+          <p class="font-poetic" style="font-size:1.3rem;line-height:1.72;margin:0 0 1rem;"><strong>Forgiveness is a beautiful thing, but I know it's your choice, not something I can demand.</strong></p>
+          <p class="font-poetic" style="font-size:1.3rem;line-height:1.72;margin:0;">So, one last request, Vaishu… can we give our friendship another chance? 🥺</p>
+          <div class="chapter-end-gate">
+            <div class="chapter-end-divider"><span></span><span>✦</span><span></span></div>
+            <p class="font-poetic" style="font-size:1.25rem;font-style:italic;color:#5b4573;margin:0 0 1.25rem;">With honest words spoken calmly, listen gently to what comes next.</p>
+            <button type="button" class="btn-chapter-continue" onclick="goChapter(5)">Continue to Chapter 6 · Second Song →</button>
+          </div>
+        </article>
+      </section>
+
+      <!-- CHAPTER 6: SONG 2 — MAAFI 🥺❤️ -->
+      <section data-chapter="5" class="story-chapter song-stage song-stage--maafi hidden">
+        <div class="song-atmos" aria-hidden="true">
+          <div class="maafi-orb" style="width:140px;height:140px;top:12%;left:8%;"></div>
+          <div class="maafi-orb" style="width:180px;height:180px;bottom:10%;right:10%;animation-delay:-3s;"></div>
+          <div class="maafi-orb" style="width:90px;height:90px;top:48%;left:46%;animation-delay:-6s;"></div>
+        </div>
+        <div class="song-stage-inner">
+          <div class="song-note-card">
+            <h3 class="font-display" style="margin:0 0 0.75rem;color:#f9d8a7;">With Quiet Hope</h3>
+            <p class="font-poetic song-msg-p">I did a mistake, but all we need is just hear this song and forgive me.</p>
+            <p class="font-poetic song-msg-p">Because this song says, "Kabhi kisi ko maaf kar bhi dooo..." 🥺</p>
+            <p class="font-poetic song-msg-p">Pakka I won't repeat the mistake. Just hear this song and think... and please forgive me.</p>
+            <p class="font-poetic song-msg-p">Just please give a chance. I won't say forget everything, but maaf kar do na meri galti kooo. Vaishhuuuu 🥺❤️</p>
+            <blockquote class="font-poetic" style="margin:0;padding-top:0.8rem;border-top:1px solid rgba(255,232,248,0.18);font-style:italic;color:#e9d7fa;">“Quiet melodies have a way of sitting softly beside honest words.”</blockquote>
+          </div>
+          <div style="text-align:center;">
+            <span class="section-tag" style="background:rgba(249,216,167,0.16);color:#f9d8a7;border-color:rgba(249,216,167,0.35);">Chapter VI · Song 2</span>
+            <h2 class="font-display" style="margin:0 0 0.3rem;color:#fff9f2;">MAAFI 🥺❤️</h2>
+            <p style="margin:0 0 1.1rem;color:rgba(246,234,255,0.82);font-size:0.9rem;">Peaceful glowing atmosphere · public/audio/song2.mp3</p>
+            <div class="song-disc-wrap">
+              <div class="song-pulse-halo" style="background:radial-gradient(circle, rgba(255,224,174,0.48), transparent 68%);"></div>
+              <div class="maafi-ripple"></div>
+              <div class="maafi-ripple maafi-ripple--2"></div>
+              <div class="song-vinyl-disc"><span style="font-size:1.45rem;color:#f9d8a7;">♫</span></div>
+            </div>
+            <div class="song-wave-bars" aria-hidden="true">
+              <span class="song-wave-bar"></span><span class="song-wave-bar"></span><span class="song-wave-bar"></span>
+              <span class="song-wave-bar"></span><span class="song-wave-bar"></span><span class="song-wave-bar"></span>
+              <span class="song-wave-bar"></span>
+            </div>
+            <div class="song-progress-wrap">
+              <div class="song-progress-track" onclick="seekSong(event, 1)"><div id="song-progress-1" class="song-progress-fill"></div></div>
+              <div class="song-time-row"><span id="song-cur-1">0:00</span><span id="song-dur-1">0:00</span></div>
+            </div>
+            <audio id="song-audio-1" preload="none" src="./public/audio/song2.mp3"></audio>
+            <button type="button" id="song-btn-1" class="btn-cinema" onclick="toggleSong(this, 1)">▶ Play Song</button>
+            <p id="song-status-1" style="margin:0.75rem 0 0;min-height:1.15em;font-size:0.82rem;color:rgba(246,234,255,0.78);"></p>
+          </div>
+        </div>
+        <div class="chapter-end-gate">
+          <div class="chapter-end-divider"><span></span><span>✦</span><span></span></div>
+          <p class="font-poetic" style="font-size:1.25rem;font-style:italic;color:#eadcf8;margin:0 0 1.25rem;">Eighteen gifts, tied in silk ribbons, wait to be unwrapped one by one.</p>
+          <button type="button" class="btn-chapter-continue" onclick="goChapter(6)">Continue to Chapter 7 · Happy 18th Birthday Gifts →</button>
+        </div>
+      </section>
+
+      <!-- CHAPTER 7: HAPPY 18TH BIRTHDAY — REAL WRAPPED PRESENTS -->
+      <section data-chapter="6" class="story-chapter hidden">
+        <div class="section-intro-banner">
+          <span class="section-tag">Chapter VII · Keepsakes</span>
+          <div class="happy-18th-crest">
+            <span style="color:#ffe2a4;">✦ ✿ ✦</span>
+            <span class="font-display" style="font-size:clamp(1.08rem,2.4vw,1.45rem);font-weight:700;letter-spacing:0.14em;">HAPPY 18TH BIRTHDAY</span>
+            <span style="color:#ffe2a4;">✦ ✿ ✦</span>
+          </div>
+          <h2 class="cinema-heading">Eighteen Wrapped Surprises</h2>
+          <p class="cinema-subline">Each ribbon-tied present opens only when you tap it—unwrap them one at a time.</p>
+        </div>
+        <div id="presents-grid" class="presents-showcase-grid"></div>
+        <div class="chapter-end-gate">
+          <div class="chapter-end-divider"><span></span><span>✦</span><span></span></div>
+          <p class="font-poetic" style="font-size:1.25rem;font-style:italic;color:#5b4573;margin:0 0 1.25rem;">Beyond the wrapped boxes waits a clear glass jar filled with glowing paper stars.</p>
+          <button type="button" class="btn-chapter-continue" onclick="goChapter(7)">Continue to Chapter 8 · Memories Jar →</button>
+        </div>
+      </section>
+
+      <!-- CHAPTER 8: SANG ZHI HIDDEN LOVE COLOURFUL STAR MILK BOTTLE -->
+      <section data-chapter="7" class="story-chapter hidden">
+        <div class="section-intro-banner">
+          <span class="section-tag">Chapter VIII · Wishing Bottle</span>
+          <h2 class="cinema-heading">A Jar Full of Little Memories</h2>
+          <p class="cinema-subline">Some moments are too precious to leave behind. Tap the jar to let a colourful star emerge with its memory.</p>
+        </div>
+        <div class="jar-stage" id="jar-stage-box">
+          <canvas id="jar-canvas" tabindex="0"></canvas>
+          <div id="jar-hint" style="position:absolute;bottom:1rem;left:50%;transform:translateX(-50%);padding:0.46rem 1.05rem;border-radius:999px;background:rgba(255,252,248,0.92);font-size:0.82rem;pointer-events:none;white-space:nowrap;">
+            ✦ Tap the jar to release a glowing star
+          </div>
+        </div>
+        <div id="emerged-papers-stream" class="emerged-papers-stream"></div>
+        <div class="chapter-end-gate">
+          <div class="chapter-end-divider"><span></span><span>✦</span><span></span></div>
+          <p class="font-poetic" style="font-size:1.25rem;font-style:italic;color:#5b4573;margin:0 0 1.25rem;">Now comes one final melody before the last chapter closes.</p>
+          <button type="button" class="btn-chapter-continue" onclick="goChapter(8)">Continue to Chapter 9 · Final Song →</button>
+        </div>
+      </section>
+
+      <!-- CHAPTER 9: FINAL SONG 3 — KABHI BHULUNGA NA TUJHE ❤️ -->
+      <section data-chapter="8" class="story-chapter song-stage song-stage--kabhi hidden">
+        <div class="song-atmos" aria-hidden="true">
+          <span class="kabhi-star" style="top:12%;left:14%;"></span>
+          <span class="kabhi-star" style="top:20%;left:42%;animation-delay:0.6s;"></span>
+          <span class="kabhi-star" style="top:14%;right:22%;animation-delay:1.2s;"></span>
+          <span class="kabhi-star" style="top:34%;right:12%;animation-delay:0.3s;"></span>
+          <span class="kabhi-star" style="bottom:28%;left:10%;animation-delay:1.8s;"></span>
+          <span class="kabhi-star" style="bottom:20%;right:30%;animation-delay:0.9s;"></span>
+        </div>
+        <div class="song-stage-inner">
+          <div style="text-align:center;">
+            <span class="section-tag" style="background:rgba(249,216,167,0.16);color:#f9d8a7;border-color:rgba(249,216,167,0.35);">Chapter IX · Final Song</span>
+            <h2 class="font-display" style="margin:0 0 0.3rem;color:#fff9f2;">KABHI BHULUNGA NA TUJHE ❤️</h2>
+            <p style="margin:0 0 1.1rem;color:rgba(246,234,255,0.82);font-size:0.9rem;">Sunset, stars &amp; nostalgic memories · public/audio/song3.mp3</p>
+            <div class="song-disc-wrap">
+              <div class="song-pulse-halo" style="background:radial-gradient(circle, rgba(255,184,132,0.52), transparent 68%);"></div>
+              <div class="song-vinyl-disc"><span style="font-size:1.45rem;color:#f9d8a7;">♫</span></div>
+            </div>
+            <div class="song-wave-bars" aria-hidden="true">
+              <span class="song-wave-bar"></span><span class="song-wave-bar"></span><span class="song-wave-bar"></span>
+              <span class="song-wave-bar"></span><span class="song-wave-bar"></span><span class="song-wave-bar"></span>
+              <span class="song-wave-bar"></span>
+            </div>
+            <div class="song-progress-wrap">
+              <div class="song-progress-track" onclick="seekSong(event, 2)"><div id="song-progress-2" class="song-progress-fill"></div></div>
+              <div class="song-time-row"><span id="song-cur-2">0:00</span><span id="song-dur-2">0:00</span></div>
+            </div>
+            <audio id="song-audio-2" preload="none" src="./public/audio/song3.mp3"></audio>
+            <button type="button" id="song-btn-2" class="btn-cinema" onclick="toggleSong(this, 2)">▶ Play Song</button>
+            <p id="song-status-2" style="margin:0.75rem 0 0;min-height:1.15em;font-size:0.82rem;color:rgba(246,234,255,0.78);"></p>
+            <div class="kabhi-memory-frame" aria-label="Nostalgic memory photos">
+              <div class="kabhi-memory-slide is-active"><img src="./public/images/memory1.jpeg" data-fallbacks="./public/images/memory1.jpg|./public/images/Memory%201.jpeg|./public/images/Memory%201.jpg" onerror="tryImgFallback(this)" alt="Memory 1" /></div>
+              <div class="kabhi-memory-slide"><img src="./public/images/vaishu%20wish.jpeg" alt="Vaishu keepsake" /></div>
+            </div>
+          </div>
+          <div class="song-note-card">
+            <h3 class="font-display" style="margin:0 0 0.75rem;color:#f9d8a7;">Always Remembered</h3>
+            <p class="font-poetic song-msg-p">Anything happen, if any distance came, maybe hope in future you will become busy in your MBBS life. I will become busy in my engineering life. But I will make sure that I won't forget you. I will never ever ever forget you, your words, your memories, your anger, your sweetness, our night talks, our chats. Whenever I irritate you, the irritation, your scoldings, your possessiveness. I won't forget anything.. Arhann won't forget!</p>
+            <blockquote class="font-poetic" style="margin:0;padding-top:0.8rem;border-top:1px solid rgba(255,232,248,0.18);font-style:italic;color:#e9d7fa;">“Even when the credits roll, some melodies stay quietly with us.”</blockquote>
+          </div>
+        </div>
+        <div class="chapter-end-gate">
+          <div class="chapter-end-divider"><span></span><span>✦</span><span></span></div>
+          <p class="font-poetic" style="font-size:1.25rem;font-style:italic;color:#eadcf8;margin:0 0 1.25rem;">One quiet question, and all the warmth this story was built to hold.</p>
+          <button type="button" class="btn-chapter-continue" onclick="goChapter(9)">Enter the Final Chapter · Friendship →</button>
+        </div>
+      </section>
+
+      <!-- CHAPTER 10: FRIENDSHIP FINALE -->
+      <section data-chapter="9" class="story-chapter hidden">
+        <div class="friendship-finale-card">
+          <span class="section-tag">Final Chapter · Always Wishing You Well</span>
+          <h2 class="cinema-heading">And If One Wish Remains Tonight…</h2>
+          <div style="display:flex;flex-direction:column;gap:1.15rem;margin-top:1.35rem;">
+            <p class="font-poetic" style="font-size:1.28rem;line-height:1.72;text-align:left;color:#2f2342;margin:0;">Heyyy Vaishhuuu, before endinggg, niku okati adagaali as a partyyyyy!</p>
+            <p class="font-poetic" style="font-size:1.28rem;line-height:1.72;text-align:left;color:#2f2342;margin:0;">Hey, future doctor! I've been suffering from a rare condition. Symptoms include missing our random conversations, silly fights and smiling at our old memories. Can you prescribe one friendship restart?</p>
+            <p class="font-poetic" style="font-size:1.28rem;line-height:1.72;text-align:left;color:#2f2342;margin:0;">Hidden Love had its beautiful storyline, but I don't want to copy a C-drama. I want our friendship to have its own storyline, with you as the lead and me as that irritating supporting character who never misses your important moments.</p>
+            <p class="font-poetic" style="font-size:1.28rem;line-height:1.72;text-align:left;color:#2f2342;margin:0;">One day, everyone might address you as Doctor Vaishu. But can I have special permission to continue calling you Vaishu maa and irritating you with my old jokes?</p>
+            <p class="font-poetic" style="font-size:1.28rem;line-height:1.72;text-align:left;color:#2f2342;margin:0;">Some chapters don't need to be erased just because they weren't perfect. Maybe they just need a better continuation. Would you give our friendship another chapter?</p>
+            <p class="font-poetic" style="font-size:1.28rem;line-height:1.72;text-align:left;color:#2f2342;margin:0;">I can't promise to be the most intelligent friend in every situation, but I can promise not to compete with your happiness. But I will try to be a loyal and perfect friend.</p>
+            <p class="font-poetic" style="font-size:1.28rem;line-height:1.72;text-align:left;color:#2f2342;margin:0;">Okay, Doctor Vaishu, final case. No more medical tests, no coding assignments and no viva questions. I have one simple request: Would you accept Ahmed's friendship proposal? I'm not asking you to become the old Vaishu overnight or asking you to forget anything. Just one opportunity to build a better friendship.</p>
+            <p class="font-poetic" style="font-size:1.28rem;line-height:1.72;text-align:left;color:#2f2342;margin:0;">May Krishna bless your dreams, guide you towards becoming the doctor you wish to be, and fill your life with happiness. And if there's room in your journey, I'd be grateful to remain a genuine friend.</p>
+            <p class="font-poetic" style="font-size:1.28rem;line-height:1.72;text-align:left;color:#2f2342;margin:0;">You are the main character of your entire Season 18. Can I be the side character who won't go away throughout your season, someone who will always be there with you? Can I be that character?</p>
+            <p class="font-poetic" style="font-size:1.28rem;line-height:1.72;text-align:left;color:#2f2342;margin:0;">Can I earn a place in your life again, not through promises, but through the way I treat you?</p>
+            <p class="font-poetic" style="font-size:1.28rem;line-height:1.72;text-align:left;color:#2f2342;margin:0;">Last but not least, can I be the one you remember first, not only in happy moments but also in sad and tough moments? Can I pursue you in friendship, the way Duan Jiaxu pursued Sang Zhi, but not as love? I want to pursue you in friendship. Will you give me a chance or an opportunity to pursue this friendship?</p>
+            <p class="font-poetic" style="font-size:1.28rem;line-height:1.72;text-align:left;color:#2f2342;margin:0;">I will try to be perfect. Yep, I'm not, but I will! Can I be your all-time headache? Can you be my every-time prescriber and my teacher? Will you teach me how to become a man? Hehehehehe!</p>
+            <p class="font-poetic" style="font-size:1.28rem;line-height:1.72;text-align:left;color:#2f2342;margin:0;">Can you give me a role in your life? Can you sign the contract, please, with no expiry date and no resignation, instead gaining promotion to the next level rather than getting removed?</p>
+            <p class="font-poetic" style="font-size:1.28rem;line-height:1.72;text-align:left;color:#2f2342;margin:0;">Heyyy Vaishhuuuu, can you be my friend or give me a chance to pursue this friendship? Please......</p>
+          </div>
+          <div style="padding:1.3rem;border-radius:22px;background:linear-gradient(145deg, rgba(249,238,254,0.92), rgba(255,243,247,0.92));border:1px solid rgba(202,168,224,0.45);margin:1.5rem 0;">
+            <p class="font-poetic" style="font-size:1.45rem;color:#4f3570;margin:0 0 0.5rem;">Once again, happy birthday to you, Vaishu! 💗</p>
+            <p class="font-script" style="font-size:1.85rem;color:#934c74;margin:0;">♡ — Ahmed</p>
+          </div>
+          <button type="button" class="btn-chapter-continue" onclick="goChapter(0)">↺ Read From Chapter 1 Again</button>
+        </div>
+      </section>
+    </div>
+
+    <!-- GIFT MODAL -->
+    <div id="gift-modal" class="paper-modal-backdrop hidden" onclick="closeGiftModal()">
+      <div class="paper-sheet" onclick="event.stopPropagation()">
+        <button type="button" class="paper-modal-close" onclick="closeGiftModal()">✕</button>
+        <p id="gm-num" class="section-tag" style="margin-bottom:0.5rem;"></p>
+        <h3 id="gm-title" class="font-display" style="margin:0 0 0.9rem;font-size:1.75rem;"></h3>
+        <p id="gm-msg" class="font-poetic" style="font-size:1.28rem;margin:0 0 1.3rem;"></p>
+        <button type="button" class="btn-cinema" onclick="closeGiftModal()">Close Present</button>
+      </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js"></script>
+    <script>
+      (function () {
+        var CHAPTER_CURTAINS = [
+          { code: 'Chapter I', title: 'HAPPY BIRTHDAY, VAISHU!', mood: 'Moonlight, pastel skies, and a birthday wish.' },
+          { code: 'Chapter II', title: 'Moments Worth Keeping', mood: 'Photographic frames drifting softly in time.' },
+          { code: 'Chapter III', title: 'A Written Story', mood: 'Every quiet thought poured slowly onto paper.' },
+          { code: 'Chapter IV', title: 'BAIRAN ❤️', mood: 'Dreamy lavender skies, warm light, and a song dedicated to you.' },
+          { code: 'Chapter V', title: 'Where I Could Have Done Better', mood: 'Accountability, stillness, and sincere respect.' },
+          { code: 'Chapter VI', title: 'MAAFI 🥺❤️', mood: 'Soft hopeful light and sincere words from the heart.' },
+          { code: 'Chapter VII', title: 'HAPPY 18TH BIRTHDAY', mood: 'Eighteen wrapped presents tied in silk ribbons.' },
+          { code: 'Chapter VIII', title: 'A Jar Full of Little Memories', mood: 'Tiny glowing stars holding treasured moments.' },
+          { code: 'Chapter IX', title: 'KABHI BHULUNGA NA TUJHE ❤️', mood: 'Sunset skies, twinkling stars, and memories that stay forever.' },
+          { code: 'Final Chapter', title: 'And If One Wish Remains Tonight…', mood: 'Graceful closure, warmth, and open skies.' },
+        ];
+
+        // Lock Sky Canvas (Restrained natural animations matching reference: moon aura, lantern glow flicker, slow clouds, twinkling stars & shooting star)
+        var skyCanvas = document.getElementById('lock-sky-canvas');
+        var skyCtx = skyCanvas.getContext('2d');
+        var stars = Array.from({ length: 80 }, function () {
+          return { x: Math.random(), y: Math.random() * 0.56, r: 0.65 + Math.random() * 1.25, ph: Math.random() * 6.28 };
+        });
+        var clouds = [
+          { x: 0.16, y: 0.34, rx: 145, ry: 26, sp: 0.000045 },
+          { x: 0.55, y: 0.28, rx: 175, ry: 30, sp: 0.000035 },
+          { x: 0.84, y: 0.36, rx: 130, ry: 24, sp: 0.00005 },
+        ];
+        var shoot = { on: false, t: 0, prog: 0 };
+
+        function sizeSky() {
+          skyCanvas.width = window.innerWidth;
+          skyCanvas.height = window.innerHeight;
+        }
+        sizeSky();
+        window.addEventListener('resize', sizeSky);
+
+        function drawSky(now) {
+          var t = now * 0.001;
+          var w = skyCanvas.width;
+          var h = skyCanvas.height;
+          skyCtx.clearRect(0, 0, w, h);
+
+          var moonAlpha = 0.12 + 0.06 * Math.sin(t * 0.8);
+          var mg = skyCtx.createRadialGradient(w * 0.27, h * 0.23, 18, w * 0.27, h * 0.23, Math.min(w, h) * 0.22);
+          mg.addColorStop(0, 'rgba(255,232,198,' + moonAlpha + ')');
+          mg.addColorStop(1, 'rgba(255,232,198,0)');
+          skyCtx.fillStyle = mg;
+          skyCtx.beginPath(); skyCtx.arc(w * 0.27, h * 0.23, Math.min(w, h) * 0.22, 0, Math.PI * 2); skyCtx.fill();
+
+          var lanAlpha = 0.15 + 0.06 * Math.sin(t * 3.1) + 0.03 * Math.cos(t * 5.7);
+          var lg = skyCtx.createRadialGradient(w * 0.12, h * 0.34, 4, w * 0.12, h * 0.34, Math.min(w, h) * 0.14);
+          lg.addColorStop(0, 'rgba(255,212,134,' + lanAlpha + ')');
+          lg.addColorStop(1, 'rgba(255,166,92,0)');
+          skyCtx.fillStyle = lg;
+          skyCtx.beginPath(); skyCtx.arc(w * 0.12, h * 0.34, Math.min(w, h) * 0.14, 0, Math.PI * 2); skyCtx.fill();
+
+          clouds.forEach(function (c) {
+            c.x += c.sp; if (c.x > 1.2) c.x = -0.2;
+            var cg = skyCtx.createRadialGradient(c.x * w, c.y * h, 8, c.x * w, c.y * h, c.rx);
+            cg.addColorStop(0, 'rgba(136,108,192,0.09)'); cg.addColorStop(1, 'rgba(136,108,192,0)');
+            skyCtx.fillStyle = cg;
+            skyCtx.beginPath(); skyCtx.ellipse(c.x * w, c.y * h, c.rx, c.ry, 0, 0, Math.PI * 2); skyCtx.fill();
+          });
+
+          stars.forEach(function (s) {
+            var a = 0.16 + 0.62 * (0.5 + 0.5 * Math.sin(t * 1.9 + s.ph));
+            skyCtx.fillStyle = 'rgba(255,246,224,' + a + ')';
+            skyCtx.beginPath(); skyCtx.arc(s.x * w, s.y * h, s.r, 0, Math.PI * 2); skyCtx.fill();
+          });
+
+          if (!shoot.on && Math.random() < 0.007) { shoot = { on: true, prog: 0 }; }
+          if (shoot.on) {
+            shoot.prog += 0.022;
+            var sx = w * (0.74 - shoot.prog * 0.16);
+            var sy = h * (0.04 + shoot.prog * 0.15);
+            var sg = skyCtx.createLinearGradient(sx, sy, sx + 86, sy - 44);
+            sg.addColorStop(0, 'rgba(255,250,234,' + Math.sin(shoot.prog * Math.PI) * 0.9 + ')');
+            sg.addColorStop(1, 'rgba(255,250,234,0)');
+            skyCtx.strokeStyle = sg; skyCtx.lineWidth = 2;
+            skyCtx.beginPath(); skyCtx.moveTo(sx, sy); skyCtx.lineTo(sx + 86, sy - 44); skyCtx.stroke();
+            if (shoot.prog >= 1) shoot.on = false;
+          }
+          if (!document.getElementById('lock-screen').classList.contains('hidden')) requestAnimationFrame(drawSky);
+        }
+        requestAnimationFrame(drawSky);
+
+        // Passkey + Layered Fireworks
+        var form = document.getElementById('passkey-form');
+        var input = document.getElementById('passkey-input');
+        var submitBtn = document.getElementById('lock-submit-btn');
+        var err = document.getElementById('passkey-error');
+        input.addEventListener('input', function () {
+          if (input.value.trim().length > 0) submitBtn.classList.remove('hidden');
+          else submitBtn.classList.add('hidden');
+        });
+        document.getElementById('toggle-eye').addEventListener('click', function () {
+          input.type = input.type === 'password' ? 'text' : 'password';
+        });
+        document.getElementById('toggle-hint').addEventListener('click', function () {
+          document.getElementById('hint-extra').classList.toggle('hidden');
+        });
+        form.addEventListener('submit', function (e) {
+          e.preventDefault();
+          var val = input.value.trim().toLowerCase();
+          if (val === 'bangaram') {
+            err.classList.add('hidden');
+            launchLayeredFireworks(function () {
+              document.getElementById('lock-screen').classList.add('hidden');
+              document.getElementById('story-root').classList.remove('hidden');
+              initUnlocked();
+            });
+          } else {
+            err.textContent = "Not quite that secret — take a gentle look at the hint ♡";
+            err.classList.remove('hidden');
+          }
+        });
+
+        function launchLayeredFireworks(done) {
+          var ov = document.getElementById('fireworks-overlay');
+          var fc = document.getElementById('fireworks-canvas');
+          var banner = document.getElementById('fireworks-banner');
+          var fctx = fc.getContext('2d');
+          ov.style.display = 'grid';
+          fc.width = window.innerWidth; fc.height = window.innerHeight;
+          var colors = ['#ffe59c', '#ff9ec8', '#d2bfff', '#9ad8ff', '#fff6e4', '#ffb38a'];
+          var sparks = [];
+          var start = performance.now();
+
+          function burst(x, y, willow) {
+            var cnt = willow ? 84 : 74;
+            for (var i = 0; i < cnt; i++) {
+              var a = (i / cnt) * Math.PI * 2 + (Math.random() - 0.5) * 0.14;
+              var sp = 2.1 + Math.random() * 4.4;
+              sparks.push({ x: x, y: y, vx: Math.cos(a) * sp, vy: Math.sin(a) * sp, c: colors[i % colors.length], life: 1, g: willow ? 0.08 : 0.05, tr: [] });
+            }
+          }
+
+          [
+            [80, 0.25, 0.28, false], [320, 0.74, 0.24, false], [650, 0.5, 0.22, true],
+            [1050, 0.3, 0.34, false], [1400, 0.7, 0.3, true], [1850, 0.5, 0.24, false]
+          ].forEach(function (cfg) {
+            setTimeout(function () { burst(fc.width * cfg[1], fc.height * cfg[2], cfg[3]); }, cfg[0]);
+          });
+
+          setTimeout(function () { banner.classList.add('show'); }, 1000);
+          setTimeout(function () { banner.classList.remove('show'); }, 3200);
+
+          function step(ts) {
+            fctx.globalCompositeOperation = 'source-over';
+            fctx.fillStyle = 'rgba(13, 8, 34, 0.2)';
+            fctx.fillRect(0, 0, fc.width, fc.height);
+            fctx.globalCompositeOperation = 'lighter';
+            for (var i = sparks.length - 1; i >= 0; i--) {
+              var s = sparks[i];
+              s.tr.push({ x: s.x, y: s.y });
+              if (s.tr.length > 6) s.tr.shift();
+              s.x += s.vx; s.y += s.vy; s.vy += s.g; s.vx *= 0.982; s.life -= 0.011;
+              if (s.life <= 0) { sparks.splice(i, 1); continue; }
+              fctx.globalAlpha = s.life;
+              fctx.strokeStyle = s.c;
+              fctx.lineWidth = 2.2;
+              fctx.beginPath();
+              s.tr.forEach(function (pt, idx) { if (idx === 0) fctx.moveTo(pt.x, pt.y); else fctx.lineTo(pt.x, pt.y); });
+              fctx.lineTo(s.x, s.y);
+              fctx.stroke();
+            }
+            fctx.globalAlpha = 1;
+            if (ts - start < 3700) requestAnimationFrame(step);
+            else { ov.style.display = 'none'; done(); }
+          }
+          requestAnimationFrame(step);
+        }
+
+        window.tryImgFallback = function (img) {
+          var raw = img.getAttribute('data-fallbacks');
+          if (!raw) return;
+          var list = raw.split('|');
+          var step = Number(img.getAttribute('data-fb-step') || '0');
+          if (step < list.length) {
+            img.setAttribute('data-fb-step', String(step + 1));
+            img.src = list[step];
+          } else {
+            img.onerror = null;
+          }
+        };
+
+        var revealObserver = 'IntersectionObserver' in window
+          ? new IntersectionObserver(function (entries) {
+              entries.forEach(function (entry) {
+                if (entry.isIntersecting) {
+                  entry.target.classList.add('is-revealed');
+                  revealObserver.unobserve(entry.target);
+                }
+              });
+            }, { threshold: 0.14 })
+          : null;
+
+        function bindScrollReveals(rootEl) {
+          var scope = rootEl || document;
+          var items = scope.querySelectorAll('.scroll-reveal');
+          items.forEach(function (item) {
+            if (!revealObserver) {
+              item.classList.add('is-revealed');
+            } else if (!item.classList.contains('is-revealed')) {
+              revealObserver.observe(item);
+            }
+          });
+        }
+
+        // Chapter transition curtain
+        var jarReady = false;
+        window.goChapter = function (idx) {
+          var meta = CHAPTER_CURTAINS[idx];
+          var cur = document.getElementById('chapter-curtain');
+          document.getElementById('curtain-code').textContent = meta.code;
+          document.getElementById('curtain-title').textContent = meta.title;
+          document.getElementById('curtain-mood').textContent = meta.mood;
+          cur.style.display = 'grid';
+
+          setTimeout(function () {
+            document.querySelectorAll('[data-chapter]').forEach(function (el) {
+              if (Number(el.getAttribute('data-chapter')) === idx) {
+                el.classList.remove('hidden');
+                bindScrollReveals(el);
+              } else {
+                el.classList.add('hidden');
+              }
+            });
+            window.scrollTo({ top: 0, behavior: 'auto' });
+            if (idx === 7 && !jarReady) {
+              jarReady = true;
+              requestAnimationFrame(function () { initThreeJar(); });
+            }
+          }, 420);
+
+          setTimeout(function () { cur.style.display = 'none'; }, 1180);
+        };
+
+        var SONG_PATHS = [
+          './public/audio/song1.mp3',
+          './public/audio/song2.mp3',
+          './public/audio/song3.mp3',
+        ];
+        var activeAudio = null;
+        var activeBtn = null;
+        var activeIdx = -1;
+
+        function resetSongUI(btn, statusText) {
+          if (!btn) return;
+          btn.textContent = '▶ Play Song';
+          var stage = btn.closest('.song-stage');
+          if (stage) stage.classList.remove('song-stage--playing');
+          if (typeof statusText === 'string') {
+            var idx = btn.id ? btn.id.replace('song-btn-', '') : '';
+            var statusEl = idx !== '' ? document.getElementById('song-status-' + idx) : null;
+            if (statusEl) statusEl.textContent = statusText;
+          }
+        }
+
+        function formatSongTime(sec) {
+          if (!isFinite(sec) || sec < 0) return '0:00';
+          var m = Math.floor(sec / 60);
+          var s = Math.floor(sec % 60);
+          return m + ':' + (s < 10 ? '0' : '') + s;
+        }
+
+        SONG_PATHS.forEach(function (path, idx) {
+          var audio = document.getElementById('song-audio-' + idx);
+          if (!audio) return;
+          var barEl = document.getElementById('song-progress-' + idx);
+          var curEl = document.getElementById('song-cur-' + idx);
+          var durEl = document.getElementById('song-dur-' + idx);
+          audio.addEventListener('loadedmetadata', function () {
+            if (durEl) durEl.textContent = formatSongTime(audio.duration);
+          });
+          audio.addEventListener('timeupdate', function () {
+            if (curEl) curEl.textContent = formatSongTime(audio.currentTime);
+            if (barEl && audio.duration) barEl.style.width = ((audio.currentTime / audio.duration) * 100) + '%';
+          });
+          audio.addEventListener('ended', function () {
+            var btn = document.getElementById('song-btn-' + idx);
+            resetSongUI(btn, '');
+            if (barEl) barEl.style.width = '0%';
+            if (curEl) curEl.textContent = '0:00';
+            if (activeAudio === audio) {
+              activeAudio = null;
+              activeBtn = null;
+              activeIdx = -1;
+            }
+          });
+          audio.addEventListener('error', function () {
+            var btn = document.getElementById('song-btn-' + idx);
+            resetSongUI(btn, 'Could not load ' + path + ' — place the MP3 file in public/audio/.');
+            if (activeAudio === audio) {
+              activeAudio = null;
+              activeBtn = null;
+              activeIdx = -1;
+            }
+          });
+        });
+
+        window.seekSong = function (ev, idx) {
+          var audio = document.getElementById('song-audio-' + idx);
+          if (!audio || !audio.duration || !ev.currentTarget) return;
+          var rect = ev.currentTarget.getBoundingClientRect();
+          var pct = Math.min(1, Math.max(0, (ev.clientX - rect.left) / rect.width));
+          audio.currentTime = pct * audio.duration;
+        };
+
+        var kabhiSlides = document.querySelectorAll('.kabhi-memory-slide');
+        if (kabhiSlides.length > 1) {
+          var kabhiPtr = 0;
+          setInterval(function () {
+            kabhiSlides[kabhiPtr].classList.remove('is-active');
+            kabhiPtr = (kabhiPtr + 1) % kabhiSlides.length;
+            kabhiSlides[kabhiPtr].classList.add('is-active');
+          }, 4200);
+        }
+
+        window.toggleSong = function (btn, idx) {
+          var audio = document.getElementById('song-audio-' + idx);
+          var statusEl = document.getElementById('song-status-' + idx);
+          if (!audio) return;
+
+          if (activeAudio && activeAudio !== audio) {
+            activeAudio.pause();
+            activeAudio.currentTime = 0;
+            resetSongUI(activeBtn, '');
+            activeAudio = null;
+            activeBtn = null;
+            activeIdx = -1;
+          }
+
+          if (!audio.paused) {
+            audio.pause();
+            resetSongUI(btn, 'Paused');
+            activeAudio = null;
+            activeBtn = null;
+            activeIdx = -1;
+            return;
+          }
+
+          if (statusEl) statusEl.textContent = '';
+          activeAudio = audio;
+          activeBtn = btn;
+          activeIdx = idx;
+          btn.textContent = '❚❚ Pause Song';
+          var stage = btn.closest('.song-stage');
+          if (stage) stage.classList.add('song-stage--playing');
+
+          var playPromise = audio.play();
+          if (playPromise && typeof playPromise.catch === 'function') {
+            playPromise.catch(function () {
+              resetSongUI(btn, 'Could not play ' + SONG_PATHS[idx] + ' — verify the MP3 file exists in public/audio/.');
+              if (activeAudio === audio) {
+                activeAudio = null;
+                activeBtn = null;
+                activeIdx = -1;
+              }
+            });
+          }
+        };
+
+        window.closeGiftModal = function () {
+          document.getElementById('gift-modal').classList.add('hidden');
+        };
+
+        function initUnlocked() {
+          // Subtle star-only ambient sparkle canvas (no flowers or petals)
+          var pc = document.getElementById('ambient-petals-canvas');
+          var pctx = pc.getContext('2d');
+          pc.width = window.innerWidth; pc.height = window.innerHeight;
+          var drift = Array.from({ length: 30 }, function () {
+            return { x: Math.random() * pc.width, y: Math.random() * pc.height, vy: -(0.12 + Math.random() * 0.22), vx: (Math.random() - 0.5) * 0.14, sz: 1.2 + Math.random() * 1.8, ph: Math.random() * 6.28 };
+          });
+          (function animStars(now) {
+            var t = (now || 0) * 0.002;
+            pctx.clearRect(0, 0, pc.width, pc.height);
+            drift.forEach(function (d) {
+              d.y += d.vy; d.x += d.vx;
+              if (d.y < -12) { d.y = pc.height + 12; d.x = Math.random() * pc.width; }
+              pctx.save();
+              pctx.globalAlpha = 0.25 + 0.5 * (0.5 + 0.5 * Math.sin(t + d.ph));
+              pctx.fillStyle = '#fff5d8';
+              pctx.beginPath(); pctx.arc(d.x, d.y, d.sz, 0, Math.PI * 2); pctx.fill();
+              pctx.restore();
+            });
+            requestAnimationFrame(animStars);
+          })();
+
+          // Build 18 Wrapped Presents
+          var GIFTS_DATA = [
+                    {
+                              "num": "01",
+                              "title": "Gift 1",
+                              "msg": "Hey vaishhu gifts iyaku annav as a cse student virtually ila ne iyadaniki ostadhi kalshi iyadaniki opportunity iyyqv kada nuvu...\nUmm umm i will be ur chatter box permanent"
+                    },
+                    {
+                              "num": "02",
+                              "title": "Gift 2",
+                              "msg": "Um um i will be always ur paint brush 😂\ncoz i will help uh to add colours"
+                    },
+                    {
+                              "num": "03",
+                              "title": "Gift 3",
+                              "msg": "Umm website isnt supporting i made this for uh"
+                    },
+                    {
+                              "num": "04",
+                              "title": "Gift 4",
+                              "msg": "Umm web idhi kuda support chestaledhu"
+                    },
+                    {
+                              "num": "05",
+                              "title": "Gift 5",
+                              "msg": "One as a blessing idhi support chestaledhu"
+                    },
+                    {
+                              "num": "06",
+                              "title": "Gift 6",
+                              "msg": "Help chesta bf set cheydaniki"
+                    },
+                    {
+                              "num": "07",
+                              "title": "Gift 7",
+                              "msg": "Help chesta tips istan"
+                    },
+                    {
+                              "num": "08",
+                              "title": "Gift 8",
+                              "msg": "Ni permanent frnd avadaniki try chestan"
+                    },
+                    {
+                              "num": "09",
+                              "title": "Gift 9",
+                              "msg": "Andar historys tista nuvu adganage\nPhn vishyam lo nik apudu em aina problem unte eh cyber ahmed ready"
+                    },
+                    {
+                              "num": "10",
+                              "title": "Gift 10",
+                              "msg": "Not in 2 mins but 5 mins lopu reply istanmn\nIdhi nadhi ankey gifts"
+                    },
+                    {
+                              "num": "11",
+                              "title": "Gift 11",
+                              "msg": "Blinkit kandi lo ledhuu\nNuvu oka mata anagane blinkit outfit eskoni ochestannn"
+                    },
+                    {
+                              "num": "12",
+                              "title": "Gift 12",
+                              "msg": "Nibba laga asall cheya idhi kuda nadhi nakey gift"
+                    },
+                    {
+                              "num": "13",
+                              "title": "Gift 13",
+                              "msg": "Umm umm promise chestan"
+                    },
+                    {
+                              "num": "14",
+                              "title": "Gift 14",
+                              "msg": "Avr odhu annav perfect frnd aiie supistan"
+                    },
+                    {
+                              "num": "15",
+                              "title": "Gift 15",
+                              "msg": "deniki force cheya"
+                    },
+                    {
+                              "num": "16",
+                              "title": "Gift 16",
+                              "msg": "Manam kalshipudu infuture apudu aina okati cheskoni osta"
+                    },
+                    {
+                              "num": "17",
+                              "title": "Gift 17",
+                              "msg": "Ni listner aita nik suggestions em iya nik ye situation lo aina support chestan"
+                    },
+                    {
+                              "num": "18",
+                              "title": "Gift 18",
+                              "msg": "See vaishuu sorry sariga gifts em levvuu nak ardam kalev virtually em iyyallii ardam kaledhu kani oka prome aita pakka chestan ki nik arey ahmed laga frnds undaliii ani prove cheypistan\nNi kosam ye situation lo una untan..\nIf in future distance oste kuda nik ahmed need unte without any question ni kosam available aipotan bare minimum eh ivi anii chestan"
+                    }
+          ];
+          var grid = document.getElementById('presents-grid');
+          var themes = [
+            { wrap: 'linear-gradient(155deg,#e7dcfa,#cdb8f2)', lid: 'linear-gradient(145deg,#f3ecff,#d8c4f7)', rib: '#8f62ce', ink: '#4d2e7d' },
+            { wrap: 'linear-gradient(155deg,#fbe2ec,#f1bed3)', lid: 'linear-gradient(145deg,#fff1f6,#f5cce0)', rib: '#c95e88', ink: '#7d284b' },
+            { wrap: 'linear-gradient(155deg,#dfeeff,#b7d5f7)', lid: 'linear-gradient(145deg,#eef6ff,#c8e0fa)', rib: '#4d82bd', ink: '#224c7d' },
+            { wrap: 'linear-gradient(155deg,#fdf3e2,#ecd6ae)', lid: 'linear-gradient(145deg,#fffaf0,#f2dfb9)', rib: '#ba8239', ink: '#6d4714' },
+            { wrap: 'linear-gradient(155deg,#e0f5eb,#b6e2cd)', lid: 'linear-gradient(145deg,#f1fcf6,#c5ebd9)', rib: '#418c6d', ink: '#1d5b42' },
+            { wrap: 'linear-gradient(155deg,#fce8dc,#f4c6af)', lid: 'linear-gradient(145deg,#fff4ed,#f8d2be)', rib: '#c56b46', ink: '#7b381b' },
+          ];
+          GIFTS_DATA.forEach(function (giftItem, idx) {
+            var th = themes[idx % themes.length];
+            var num = giftItem.num;
+            var btn = document.createElement('button');
+            btn.type = 'button';
+            btn.className = 'present-box-btn';
+            btn.innerHTML =
+              '<div class="present-bow-sculpture">' +
+              '<span class="present-bow-wing present-bow-wing--l" style="background:' + th.rib + ';"></span>' +
+              '<span class="present-bow-wing present-bow-wing--r" style="background:' + th.rib + ';"></span>' +
+              '<span class="present-bow-knot" style="background:' + th.rib + ';"></span>' +
+              '</div>' +
+              '<div class="present-box-lid" style="background:' + th.lid + ';">' +
+              '<span style="position:absolute;left:50%;top:0;bottom:0;width:18px;transform:translateX(-50%);background:' + th.rib + ';opacity:0.9;"></span>' +
+              '</div>' +
+              '<div class="present-box-cube" style="background:' + th.wrap + ';">' +
+              '<span style="position:absolute;left:50%;top:0;bottom:0;width:18px;transform:translateX(-50%);background:' + th.rib + ';opacity:0.86;"></span>' +
+              '<span style="position:absolute;left:0;right:0;top:50%;height:14px;transform:translateY(-50%);background:' + th.rib + ';opacity:0.68;"></span>' +
+              '<div style="position:relative;z-index:2;padding:0.35rem 0.68rem;border-radius:10px;background:#fffaf5;color:' + th.ink + ';box-shadow:0 6px 14px rgba(32,18,56,0.18);">' +
+              '<strong style="display:block;font-size:0.82rem;">#' + num + '</strong>' +
+              '<span class="tag-st" style="font-size:0.64rem;font-weight:600;text-transform:uppercase;">Tap to Open</span>' +
+              '</div></div>' +
+              '<span class="font-poetic" style="margin-top:0.65rem;font-size:1rem;">' + giftItem.title + '</span>';
+
+            btn.addEventListener('click', function () {
+              btn.classList.add('is-popping');
+              btn.querySelector('.tag-st').textContent = 'Opened ✦';
+              setTimeout(function () {
+                btn.classList.remove('is-popping');
+                document.getElementById('gm-num').textContent = 'Gift #' + num;
+                document.getElementById('gm-title').textContent = giftItem.title;
+                var msgEl = document.getElementById('gm-msg');
+                msgEl.style.whiteSpace = 'pre-line';
+                msgEl.textContent = giftItem.msg;
+                document.getElementById('gift-modal').classList.remove('hidden');
+              }, 420);
+            });
+            grid.appendChild(btn);
+          });
+        }
+
+        function initThreeJar() {
+          var canvas = document.getElementById('jar-canvas');
+          var stageBox = document.getElementById('jar-stage-box');
+          var streamEl = document.getElementById('emerged-papers-stream');
+          var hintEl = document.getElementById('jar-hint');
+          if (!canvas || !stageBox) return;
+          var w = Math.max(stageBox.clientWidth, 300);
+          var h = Math.max(stageBox.clientHeight, 360);
+
+          var STAR_THEMES = {
+            lavender: { hex: 0xc8a8ff, star: '#b993ff', glow: 'rgba(185,147,255,0.55)', bg: 'linear-gradient(165deg,#f6efff,#ede0ff)', bd: 'rgba(166,128,232,0.55)', ink: '#593796' },
+            purple: { hex: 0xa474f2, star: '#9b64ea', glow: 'rgba(155,100,234,0.55)', bg: 'linear-gradient(165deg,#f3e8ff,#e5d2ff)', bd: 'rgba(148,96,224,0.55)', ink: '#4d2787' },
+            pink: { hex: 0xf78fb8, star: '#f47ca8', glow: 'rgba(244,124,168,0.55)', bg: 'linear-gradient(165deg,#fff0f5,#fde0eb)', bd: 'rgba(224,120,160,0.52)', ink: '#8d2d52' },
+            blue: { hex: 0x7cb8ff, star: '#6baef7', glow: 'rgba(107,174,247,0.55)', bg: 'linear-gradient(165deg,#eff6ff,#dcebff)', bd: 'rgba(105,164,230,0.5)', ink: '#23528a' },
+            cyan: { hex: 0x67e3f0, star: '#4fd5e4', glow: 'rgba(79,213,228,0.55)', bg: 'linear-gradient(165deg,#ecfcff,#d6f7fb)', bd: 'rgba(79,198,214,0.52)', ink: '#186470' },
+            yellow: { hex: 0xffe46b, star: '#f5d24e', glow: 'rgba(245,210,78,0.55)', bg: 'linear-gradient(165deg,#fffceb,#fff4cb)', bd: 'rgba(218,182,74,0.52)', ink: '#785a10' },
+            gold: { hex: 0xf7bd56, star: '#eea840', glow: 'rgba(238,168,64,0.58)', bg: 'linear-gradient(165deg,#fff7ea,#fde6c2)', bd: 'rgba(214,152,64,0.55)', ink: '#7d4a11' },
+            mint: { hex: 0x8ae8be, star: '#6bd8a8', glow: 'rgba(107,216,168,0.52)', bg: 'linear-gradient(165deg,#edfcf4,#d6f5e5)', bd: 'rgba(92,186,142,0.5)', ink: '#1f6445' },
+            peach: { hex: 0xffb38a, star: '#f49c6e', glow: 'rgba(244,156,110,0.55)', bg: 'linear-gradient(165deg,#fff4ed,#fde0cf)', bd: 'rgba(220,140,100,0.52)', ink: '#823f1c' },
+          };
+          var COLOR_LIST = ['pink', 'lavender', 'yellow', 'cyan', 'purple', 'blue', 'gold', 'mint', 'peach'];
+          var jarNotes = [
+                    {
+                              "title": "Wish 1",
+                              "ck": "pink",
+                              "msg": "Iwish you never lose your beautiful smile and always have countless reasons to be happy."
+                    },
+                    {
+                              "title": "Wish 2",
+                              "ck": "yellow",
+                              "msg": "May you achieve every dream you've ever imagined and reach heights you've always wished for."
+                    },
+                    {
+                              "title": "Wish 3",
+                              "ck": "cyan",
+                              "msg": "I wish your life is filled with happiness, peaceful moments and beautiful surprises."
+                    },
+                    {
+                              "title": "Wish 4",
+                              "ck": "lavender",
+                              "msg": "May you always remain the same funny, talkative, silly and sometimes irritating Vaishu."
+                    },
+                    {
+                              "title": "Wish 5",
+                              "ck": "purple",
+                              "msg": "I wish you experience all the beautiful things you've watched in your favourite C-dramas.\nI wish vaishu get her phn and puppy soon in 2027"
+                    },
+                    {
+                              "title": "Wish 6",
+                              "ck": "gold",
+                              "msg": "I wish i will call her vaishuu maa again and get my theme backk"
+                    },
+                    {
+                              "title": "Wish 7",
+                              "ck": "blue",
+                              "msg": "wish we could talk like we used to, without thinking twice before sending a message."
+                    },
+                    {
+                              "title": "Wish 8",
+                              "ck": "mint",
+                              "msg": "I wish we could share random stories, songs, reels and everything happening in our daily lives again."
+                    },
+                    {
+                              "title": "Wish 9",
+                              "ck": "peach",
+                              "msg": "I wish our silly fights, teasing, truth-or-dare sessions and endless laughter find their way back someday."
+                    },
+                    {
+                              "title": "Wish 10",
+                              "ck": "lavender",
+                              "msg": "I wish we could become comfortable enough to share even the smallest things without hesitation."
+                    },
+                    {
+                              "title": "Wish 11",
+                              "ck": "purple",
+                              "msg": "I wish we get an opportunity to create new memories that become just as special as our old ones."
+                    },
+                    {
+                              "title": "Wish 12",
+                              "ck": "pink",
+                              "msg": "I wish someday we can look back at everything, smile and feel happy about how far our friendship has come."
+                    },
+                    {
+                              "title": "Wish 13",
+                              "ck": "gold",
+                              "msg": "wish your dream of becoming a doctor comes true. May all your hard work turn into success, and may you make yourself and everyone who believes in you proud."
+                    },
+                    {
+                              "title": "Wish 14",
+                              "ck": "cyan",
+                              "msg": "I wish I could receive a call from you today, even if it's just for a little while, so I could wish you personally on your special day."
+                    },
+                    {
+                              "title": "Wish 15",
+                              "ck": "yellow",
+                              "msg": "I wish I could call you Ishuma again, tease you with that name and enjoy those little moments we used to share."
+                    },
+                    {
+                              "title": "Wish 16",
+                              "ck": "pink",
+                              "msg": "And my biggest wish of all... Vaishuma, I wish you could forgive me. I know I cannot change what happened, but I genuinely wish I could get an opportunity to rebuild your trust and show you how much I've understood my mistakes. 💗"
+                    },
+                    {
+                              "title": "Wish 17",
+                              "ck": "lavender",
+                              "msg": "I wish to meet you at least once in my life, someday when I've achieved something meaningful and become a better version of myself. 💗"
+                    },
+                    {
+                              "title": "Wish 18",
+                              "ck": "gold",
+                              "msg": "I wish all these wishes comes true"
+                    }
+          ];
+
+          var nextPtr = 0;
+          var clickBusy = false;
+          function appendStarPaper(noteObj) {
+            var th = STAR_THEMES[noteObj.ck] || STAR_THEMES.pink;
+            var unit = document.createElement('article');
+            unit.className = 'emerged-star-note-unit';
+            var starDiv = document.createElement('div');
+            starDiv.className = 'emerged-star-crest';
+            starDiv.style.color = th.star;
+            starDiv.style.filter = 'drop-shadow(0 0 12px ' + th.glow + ')';
+            starDiv.textContent = '★';
+
+            var paper = document.createElement('div');
+            paper.className = 'emerged-coloured-paper';
+            paper.style.background = th.bg;
+            paper.style.borderColor = th.bd;
+
+            var h3 = document.createElement('h3');
+            h3.className = 'font-handwritten';
+            h3.style.margin = '0 0 0.5rem';
+            h3.style.fontSize = '1.55rem';
+            h3.style.color = th.ink;
+            h3.textContent = noteObj.title;
+
+            var reveal = document.createElement('div');
+            reveal.className = 'emerged-downward-reveal';
+
+            var p = document.createElement('p');
+            p.className = 'font-handwritten';
+            p.style.margin = '0';
+            p.style.fontSize = '1.42rem';
+            p.style.lineHeight = '1.5';
+            p.style.color = '#241b35';
+            p.style.whiteSpace = 'pre-line';
+            p.textContent = noteObj.msg;
+
+            var glyph = document.createElement('div');
+            glyph.style.fontSize = '1.15rem';
+            glyph.style.marginTop = '0.35rem';
+            glyph.style.color = th.ink;
+            glyph.textContent = '✦';
+
+            reveal.appendChild(p);
+            reveal.appendChild(glyph);
+            paper.appendChild(h3);
+            paper.appendChild(reveal);
+            unit.appendChild(starDiv);
+            unit.appendChild(paper);
+
+            if (streamEl.firstChild) streamEl.insertBefore(unit, streamEl.firstChild);
+            else streamEl.appendChild(unit);
+          }
+
+          function run2DJarFallback() {
+            var ctx2d = canvas.getContext('2d');
+            canvas.width = w; canvas.height = h;
+            var starPts = COLOR_LIST.map(function (k, idx) {
+              return { color: STAR_THEMES[k].star, x: w / 2 - 44 + (idx % 3) * 44, y: 175 + Math.floor(idx / 3) * 32, ph: idx * 0.7 };
+            });
+            function draw2D(ts) {
+              var sec = (ts || 0) * 0.002;
+              ctx2d.clearRect(0, 0, w, h);
+              ctx2d.strokeStyle = 'rgba(130, 150, 195, 0.72)'; ctx2d.lineWidth = 3;
+              ctx2d.strokeRect(w / 2 - 76, 65, 152, 245);
+              ctx2d.fillStyle = 'rgba(230, 194, 128, 0.85)';
+              ctx2d.fillRect(w / 2 - 42, 42, 84, 22);
+              starPts.forEach(function (sp) {
+                ctx2d.fillStyle = sp.color;
+                ctx2d.beginPath();
+                ctx2d.arc(sp.x, sp.y + Math.sin(sec + sp.ph) * 4, 12, 0, Math.PI * 2);
+                ctx2d.fill();
+              });
+              requestAnimationFrame(draw2D);
+            }
+            requestAnimationFrame(draw2D);
+            stageBox.addEventListener('click', function () {
+              if (clickBusy) return;
+              clickBusy = true;
+              var n = jarNotes[nextPtr % jarNotes.length]; nextPtr++;
+              hintEl.textContent = '✦ A star is emerging...';
+              setTimeout(function () {
+                appendStarPaper(n);
+                hintEl.textContent = '✦ Tap the jar again for the next wish';
+                clickBusy = false;
+              }, 360);
+            });
+          }
+
+          if (!window.THREE) {
+            run2DJarFallback();
+            return;
+          }
+
+          var scene = new THREE.Scene();
+          var camera = new THREE.PerspectiveCamera(40, w / h, 0.1, 60);
+          camera.position.set(0, 0.15, 5.7);
+          var renderer;
+          try {
+            renderer = new THREE.WebGLRenderer({ canvas: canvas, antialias: true, alpha: true });
+          } catch (e) {
+            run2DJarFallback();
+            return;
+          }
+          renderer.setSize(w, h);
+          renderer.setPixelRatio(Math.min(window.devicePixelRatio || 1, 2));
+
+          scene.add(new THREE.AmbientLight(0xffffff, 1.25));
+          var kl = new THREE.DirectionalLight(0xfffaf2, 1.85);
+          kl.position.set(4.5, 6.5, 6);
+          scene.add(kl);
+
+          var jarGroup = new THREE.Group();
+          jarGroup.position.set(0, -0.12, 0);
+          scene.add(jarGroup);
+
+          var pts = [
+            new THREE.Vector2(0.0, -1.62), new THREE.Vector2(0.92, -1.62), new THREE.Vector2(0.99, -1.48),
+            new THREE.Vector2(1.0, 0.2), new THREE.Vector2(0.8, 0.65), new THREE.Vector2(0.5, 1.05),
+            new THREE.Vector2(0.46, 1.44), new THREE.Vector2(0.5, 1.54),
+          ];
+          var bottle = new THREE.Mesh(
+            new THREE.LatheGeometry(pts, 52),
+            new THREE.MeshPhysicalMaterial({ color: 0xf7ecff, emissive: 0x5c3e82, emissiveIntensity: 0.2, transparent: true, opacity: 0.3, roughness: 0.05, side: THREE.DoubleSide })
+          );
+          bottle.renderOrder = 3;
+          jarGroup.add(bottle);
+
+          var goldMat = new THREE.MeshStandardMaterial({ color: 0xe6c280, emissive: 0x5a3e18, emissiveIntensity: 0.22, metalness: 0.72, roughness: 0.24 });
+          var baseCollar = new THREE.Mesh(new THREE.TorusGeometry(0.95, 0.025, 14, 52), goldMat);
+          baseCollar.rotation.x = Math.PI / 2;
+          baseCollar.position.y = -1.53;
+          jarGroup.add(baseCollar);
+
+          var neckRibbon = new THREE.Mesh(new THREE.TorusGeometry(0.49, 0.044, 16, 44), new THREE.MeshStandardMaterial({ color: 0xd2a8f7, emissive: 0x4b2b7a, emissiveIntensity: 0.25, roughness: 0.36 }));
+          neckRibbon.rotation.x = Math.PI / 2;
+          neckRibbon.position.y = 1.08;
+          jarGroup.add(neckRibbon);
+
+          var cap = new THREE.Group();
+          cap.position.y = 1.5;
+          cap.add(new THREE.Mesh(new THREE.CylinderGeometry(0.51, 0.54, 0.24, 44), new THREE.MeshStandardMaterial({ color: 0xfbf4ec, roughness: 0.24, metalness: 0.16 })));
+          var capRingLo = new THREE.Mesh(new THREE.CylinderGeometry(0.545, 0.545, 0.045, 44), goldMat);
+          capRingLo.position.y = -0.1;
+          var capRingHi = new THREE.Mesh(new THREE.CylinderGeometry(0.515, 0.515, 0.035, 44), goldMat);
+          capRingHi.position.y = 0.11;
+          var capJewel = new THREE.Mesh(new THREE.SphereGeometry(0.11, 24, 16), goldMat);
+          capJewel.scale.set(1.2, 0.65, 1.2);
+          capJewel.position.y = 0.16;
+          cap.add(capRingLo, capRingHi, capJewel);
+          jarGroup.add(cap);
+
+          var starGeo = new THREE.OctahedronGeometry(0.155, 0);
+          var jarStars = [];
+          for (var i = 0; i < 58; i++) {
+            var layer = Math.floor(i / 8);
+            var ang = i * 2.39996 + layer * 0.48;
+            var rad = (0.12 + ((i % 4) / 4) * (layer > 5 ? 0.54 : 0.7)) * 0.92;
+            var ck = COLOR_LIST[i % COLOR_LIST.length];
+            var m = new THREE.Mesh(starGeo, new THREE.MeshStandardMaterial({
+              color: STAR_THEMES[ck].hex, emissive: STAR_THEMES[ck].hex, emissiveIntensity: 0.28, roughness: 0.52
+            }));
+            m.position.set(Math.cos(ang) * rad, -1.42 + layer * 0.22, Math.sin(ang) * rad);
+            m.rotation.set(Math.random() * 3, Math.random() * 3, Math.random() * 3);
+            jarGroup.add(m);
+            jarStars.push({ mesh: m, homeY: m.position.y, ph: i * 0.55 });
+          }
+
+          var flyMat = new THREE.MeshStandardMaterial({ color: 0xf78fb8, emissive: 0xf78fb8, emissiveIntensity: 0.75, roughness: 0.4 });
+          var flyStar = new THREE.Mesh(starGeo, flyMat);
+          flyStar.visible = false;
+          jarGroup.add(flyStar);
+
+          var releasing = false, relProg = 0, refillBoost = 0, t = 0;
+          var sStart = new THREE.Vector3(0, 0.1, 0.2);
+          var sNeck = new THREE.Vector3(0, 1.95, 0.15);
+          var sExit = new THREE.Vector3(0.45, 2.35, 1.45);
+
+          stageBox.addEventListener('click', function () {
+            if (clickBusy) return;
+            clickBusy = true;
+            var wrapAround = nextPtr > 0 && nextPtr % jarNotes.length === 0;
+            if (wrapAround) refillBoost = 1;
+            var chosen = jarNotes[nextPtr % jarNotes.length];
+            nextPtr += 1;
+
+            flyMat.color.setHex(STAR_THEMES[chosen.ck].hex);
+            flyMat.emissive.setHex(STAR_THEMES[chosen.ck].hex);
+            flyStar.position.copy(sStart);
+            flyStar.scale.setScalar(1.1);
+            flyStar.visible = true;
+            releasing = true;
+            relProg = 0;
+            hintEl.textContent = '✦ A star is emerging...';
+
+            setTimeout(function () {
+              appendStarPaper(chosen);
+              hintEl.textContent = '✦ Tap the jar again for the next star';
+              clickBusy = false;
+            }, 720);
+          });
+
+          (function loop() {
+            requestAnimationFrame(loop);
+            t += 0.016;
+            jarGroup.rotation.y += 0.005;
+            if (refillBoost > 0) refillBoost = Math.max(0, refillBoost - 0.025);
+            jarStars.forEach(function (st, idx) {
+              st.mesh.position.y = st.homeY + Math.sin(t * 1.5 + st.ph) * 0.022 + Math.sin(refillBoost * Math.PI) * 0.1;
+              st.mesh.material.emissiveIntensity = 0.24 + Math.sin(t * 2 + idx) * 0.14 + refillBoost * 0.45;
+            });
+            if (releasing) {
+              relProg = Math.min(1, relProg + 0.024);
+              cap.position.y = 1.5 + Math.sin(relProg * Math.PI) * 0.82;
+              if (relProg < 0.55) flyStar.position.lerpVectors(sStart, sNeck, relProg / 0.55);
+              else flyStar.position.lerpVectors(sNeck, sExit, (relProg - 0.55) / 0.45);
+              flyStar.rotation.y += 0.08;
+              flyStar.scale.setScalar(1.1 + relProg * 0.7);
+              if (relProg >= 1) { releasing = false; flyStar.visible = false; }
+            } else {
+              cap.position.y += (1.5 - cap.position.y) * 0.14;
+            }
+            renderer.render(scene, camera);
+          })();
+        }
+      })();
+    </script>
+  </body>
+</html>
